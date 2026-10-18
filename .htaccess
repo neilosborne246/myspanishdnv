@@ -1,0 +1,6 @@
+# myspanishdnv.com — tracked in Git and deployed by Hostinger Git into public_html.
+# No .htaccess existed on the server before this file (hosting check, 18 Oct 2026).
+
+# Rule 1 — duplicate insurance guide consolidated into the insurance requirement page (301).
+# Matches the folder URL with or without a trailing slash, and its index.html; query strings are passed through.
+RedirectMatch 301 ^/blog/spain-dnv-health-insurance-guide(?:/|/index\.html)?$ https://myspanishdnv.com/requirements/health-insurance-requirement/

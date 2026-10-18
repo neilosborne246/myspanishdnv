@@ -101,7 +101,7 @@
           {
             "@type": "Question",
             "name": "Does the income requirement increase if I include family members on my DNV?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. For the first accompanying family member (often a spouse or partner) you must demonstrate an additional 75% of the SMI (approximately €1,068/month in 2026), and 25% of the SMI (approximately €356/month) for each further family member, such as a child. So a couple applying together would need to show €2,849 + €1,068 = €3,917/month. A family of four would need approximately €2,849 + €1,068 + (2 × €356) = €4,629/month." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. For the first accompanying family member (often a spouse or partner) you must demonstrate an additional 75% of the SMI (approximately €1,068/month in 2026), and 25% of the SMI (approximately €356/month) for each further family member, such as a child. So a couple applying together would need to show €2,849 + €1,068.38 ≈ €3,917/month. A family of four would need approximately €2,849 + €1,068.38 + (2 × €356.13) ≈ €4,630/month." }
           }
         ]
       }
@@ -528,17 +528,17 @@
             <tr>
               <td>Applicant + spouse + 1 child</td>
               <td>200% SMI + 75% SMI + 25% SMI</td>
-              <td class="highlight">€4,273</td>
+              <td class="highlight">€4,274</td>
             </tr>
             <tr>
               <td>Applicant + spouse + 2 children</td>
               <td>200% SMI + 75% SMI + 2 × 25% SMI</td>
-              <td class="highlight">€4,629</td>
+              <td class="highlight">€4,630</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p style="font-size:0.82rem; color:var(--text-muted-light); margin-top:1rem;">Figures based on the 2026 SMI (€17,094/year, Real Decreto 126/2026): 200% = €2,849, 75% = €1,068 and 25% = €356 per month. The SMI is reviewed annually; figures may change for future applications.</p>
+      <p style="font-size:0.82rem; color:var(--text-muted-light); margin-top:1rem;">Figures based on the 2026 SMI (€17,094/year, Real Decreto 126/2026) on a 12-payment monthly basis of €1,424.50: 200% = €2,849, 75% = €1,068.375 and 25% = €356.125 per month. Totals are calculated from the exact percentages and rounded to the nearest euro only at the end. The SMI is reviewed annually; figures may change for future applications.</p>
     </div>
   </section>
 
@@ -777,12 +777,15 @@
   });
 
   // Income calculator
-  const BASE = 2849;    // 200% SMI 2026
-  const FIRST_DEP = 1068; // 75% SMI 2026 — spouse/partner or first family member
-  const EXTRA_DEP = 356;  // 25% SMI 2026 — each further family member
+  // 2026 SMI €17,094/year (RD 126/2026) on a 12-payment monthly basis — provisional; the basis question is open.
+  const SMI_MONTHLY = 17094 / 12; // €1,424.50
+  // UGE FAQ item 20: 200% for the holder, +75% for the first accompanying family member, +25% for each additional member.
+  // Thresholds are exact; only the displayed figures are rounded (formatEur).
 
   function formatEur(n) {
-    return '€' + Math.round(n).toLocaleString('en-GB');
+    // whole euros where exact; otherwise show cents so a threshold such as €3,917.375 is never displayed as a figure the user can meet and still fail
+    const whole = Math.abs(n - Math.round(n)) < 0.005;
+    return '€' + n.toLocaleString('en-GB', whole ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   }
 
   function calcUpdate() {
@@ -796,7 +799,7 @@
       return;
     }
 
-    const threshold = BASE + (familyVal >= 2 ? FIRST_DEP : 0) + Math.max(0, familyVal - 2) * EXTRA_DEP;
+    const threshold = SMI_MONTHLY * (2 + (familyVal >= 2 ? 0.75 : 0) + Math.max(0, familyVal - 2) * 0.25);
     const passes = incomeVal >= threshold;
     const gap = Math.abs(incomeVal - threshold);
     const surplus = incomeVal - threshold;
@@ -807,7 +810,7 @@
       resultEl.innerHTML = `
         <span class="calc-result-icon">✓</span>
         <div class="calc-result-verdict">You meet the income requirement</div>
-        <p class="calc-result-detail">Your monthly income of ${formatEur(incomeVal)} exceeds the required ${formatEur(threshold)} for ${familyVal} ${familyVal === 1 ? 'applicant' : 'applicants'}.</p>
+        <p class="calc-result-detail">Your monthly income of ${formatEur(incomeVal)} meets or exceeds the required ${formatEur(threshold)} for ${familyVal} ${familyVal === 1 ? 'applicant' : 'applicants'}.</p>
         <div class="calc-result-nums">
           <div class="calc-num-item">
             <div class="calc-num-val">${formatEur(incomeVal)}</div>

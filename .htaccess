@@ -1,6 +1,15 @@
 # myspanishdnv.com — tracked in Git and deployed by Hostinger Git into public_html.
 # No .htaccess existed on the server before this file (hosting check, 18 Oct 2026).
+# HTTP -> HTTPS is handled by Hostinger/hCDN, not here.
+
+RewriteEngine On
 
 # Rule 1 — duplicate insurance guide consolidated into the insurance requirement page (301).
+# Listed first and matched on ANY host, so www + the old guide URL reaches the final URL in one redirect.
 # Matches the folder URL with or without a trailing slash, and its index.html; query strings are passed through.
-RedirectMatch 301 ^/blog/spain-dnv-health-insurance-guide(?:/|/index\.html)?$ https://myspanishdnv.com/requirements/health-insurance-requirement/
+RewriteRule ^blog/spain-dnv-health-insurance-guide(?:/|/index\.html)?$ https://myspanishdnv.com/requirements/health-insurance-requirement/ [R=301,L]
+
+# Rule 2 — www -> apex (301), preserving the path and query string.
+# Every canonical, og:url, sitemap <loc> and the robots.txt Sitemap line already use https://myspanishdnv.com.
+RewriteCond %{HTTP_HOST} ^www\.myspanishdnv\.com$ [NC]
+RewriteRule ^ https://myspanishdnv.com%{REQUEST_URI} [R=301,L]

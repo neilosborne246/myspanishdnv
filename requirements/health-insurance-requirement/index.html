@@ -130,6 +130,26 @@
           },
           {
             "@type": "Question",
+            "name": "Who arranges the health insurance?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Our insurance partner Spanish Health Insurance quotes and arranges the policy, and Sanitas is the insurer that accepts you and issues the policy. We explain what the DNV accepts and, if you use our visa service, prepare your visa application. Premiums are separate from our visa service fees." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I pay for the first year up front?",
+            "acceptedAnswer": { "@type": "Answer", "text": "For visa applications, the first year is paid in advance. Sanitas supplies an individual certificate and, where applicable, a separate receipt showing payment. Confirm the requirements for your application before choosing a payment arrangement." }
+          },
+          {
+            "@type": "Question",
+            "name": "What documents will I receive?",
+            "acceptedAnswer": { "@type": "Answer", "text": "You receive your policy documents and an individual certificate for each insured person, showing the insured person's identity, policy details, cover dates and relevant cover information, plus a separate receipt where applicable." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I add my children to the policy later?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A child can usually be added to an existing family policy. If the child is joining your DNV application later, their healthcare cover needs to be in place when they are added, so request a quote for them before you file." }
+          },
+          {
+            "@type": "Question",
             "name": "How much does private health insurance for the DNV cost?",
             "acceptedAnswer": { "@type": "Answer", "text": "Premiums depend on age, the cover chosen and how many people are included. Spanish Health Insurance gives you an exact Sanitas quote for you or your family. Insurance premiums are separate from our visa service fees." }
           },
@@ -267,6 +287,11 @@
     .content-block { max-width: 760px; }
     .content-block h2 { font-family: var(--ff-display); font-size: clamp(1.4rem, 2.5vw, 1.9rem); font-weight: 500; line-height: 1.2; margin-bottom: 1rem; margin-top: 2.5rem; }
     .content-block h2:first-child { margin-top: 0; }
+    .content-block h3 { font-family: var(--ff-display); font-size: 1.15rem; font-weight: 600; line-height: 1.3; margin: 1.75rem 0 0.6rem; }
+    .light-section .content-block h3 { color: var(--navy); }
+    .light-section .info-card p { color: var(--text-muted); }
+    .content-block ol { margin: 1rem 0 1rem 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; }
+    .light-section .content-block ol li { font-size: 0.97rem; line-height: 1.7; font-weight: 300; color: var(--text-muted); }
     .content-block p { font-size: 1rem; line-height: 1.8; margin-bottom: 1rem; font-weight: 300; }
     .content-block ul { margin: 1rem 0 1rem 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; }
     .content-block ul li { font-size: 0.97rem; line-height: 1.7; font-weight: 300; }
@@ -445,15 +470,25 @@
     </div>
   </div>
 
-  <!-- INSURANCE WITHOUT A VISA SERVICE -->
-  <section class="light-section">
+  <!-- CHOOSE YOUR ROUTE -->
+  <section class="light-section" id="routes">
     <div class="section-inner">
-      <p class="section-label">Insurance only</p>
-      <h2 class="section-title">Get health insurance without buying a visa service</h2>
-      <div class="content-block">
-        <p>You do not need to use our visa service to get a quote. Insurance is quoted and arranged separately, so you can request one if you are applying for the DNV yourself, using another adviser, or already living in Spain and simply want private cover.</p>
-        <p>Quotes are for Sanitas private health insurance, arranged through our insurance partner Spanish Health Insurance. Premiums depend on age, the cover chosen and how many people are included, and they are always separate from our visa service fees.</p>
-        <p style="margin-top:1.5rem;"><a href="https://spanish-healthinsurance.com/get-a-quote/?utm_source=myspanishdnv&amp;utm_medium=referral&amp;utm_campaign=dnv_health_insurance&amp;utm_content=insurance_page_insurance_only" class="btn-primary" rel="noopener">Get my health insurance quote →</a></p>
+      <p class="section-label">Choose your route</p>
+      <h2 class="section-title">Insurance only, or visa help and insurance</h2>
+      <p class="section-body">You do not need to use our visa service to get a quote. Insurance is quoted and arranged separately, through our insurance partner Spanish Health Insurance, and premiums are always separate from our visa service fees.</p>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="info-card-label">Insurance only</div>
+          <h3>I need health insurance only</h3>
+          <p>For anyone applying for the DNV themselves, working with another adviser, already holding a DNV, or living in Spain and wanting private cover. You go straight to a Sanitas quote — no visa service, no visa account.</p>
+          <p style="margin-top:1.25rem;"><a href="https://spanish-healthinsurance.com/get-a-quote/?utm_source=myspanishdnv&amp;utm_medium=referral&amp;utm_campaign=dnv_health_insurance&amp;utm_content=insurance_page_route_insurance_only" class="btn-primary" rel="noopener">Get my health insurance quote →</a></p>
+        </div>
+        <div class="info-card">
+          <div class="info-card-label">Visa help and insurance</div>
+          <h3>I need visa help and health insurance</h3>
+          <p>Our team prepares and files your DNV application, and we check that your healthcare cover fits it. Your insurance is still quoted and arranged separately, so you can request the quote now and start your application when you are ready.</p>
+          <p style="margin-top:1.25rem; display:flex; flex-wrap:wrap; gap:0.75rem;"><a href="https://dashboard.platinumlegalspain.com/dnv" class="btn-primary" rel="noopener">Start my DNV application →</a> <a href="https://spanish-healthinsurance.com/get-a-quote/?utm_source=myspanishdnv&amp;utm_medium=referral&amp;utm_campaign=dnv_health_insurance&amp;utm_content=insurance_page_route_visa_plus" rel="noopener" style="align-self:center; font-weight:600;">Get my health insurance quote</a></p>
+        </div>
       </div>
     </div>
   </section>
@@ -548,6 +583,30 @@
     </div>
   </section>
 
+  <!-- HOW BUYING WORKS -->
+  <section class="light-section" id="how-buying-works">
+    <div class="section-inner">
+      <p class="section-label">From quote to cover</p>
+      <h2 class="section-title">How buying your policy works</h2>
+      <div class="content-block">
+        <p>We explain what the DNV accepts and, if you use our visa service, prepare your application. Spanish Health Insurance quotes and arranges your policy. Sanitas is the insurer: it decides whether to accept you and issues your policy.</p>
+        <h3>1. Request your quote</h3>
+        <p>Tell Spanish Health Insurance who needs cover, their ages, where in Spain you will live and when cover should start. Unfortunately, we cannot currently arrange Sanitas health-insurance policies for residents of Navarra or Cantabria.</p>
+        <h3>2. Choose your cover</h3>
+        <p>You receive a personalised quotation. For a DNV application, choose a plan without co-payments or waiting periods; the quotation shows the premium for everyone included.</p>
+        <h3>3. Apply and be accepted</h3>
+        <p>You complete the insurer's application, which can include health questions. Acceptance is the insurer's decision, and pre-existing conditions can affect the terms offered.</p>
+        <h3>4. Pay for the first year</h3>
+        <p>For visa applications, the first year is paid in advance. Sanitas supplies an individual certificate and, where applicable, a separate receipt showing payment. Confirm the requirements for your application before choosing a payment arrangement.</p>
+        <h3>5. Receive your documents</h3>
+        <p>You receive your policy documents and a certificate for each insured person. Certificates are issued individually and contain the insured person's identity, policy details, cover dates and relevant cover information.</p>
+        <h3>6. Cover starts</h3>
+        <p>Cover begins on the policy start date. For a DNV application the policy must already be in force when you apply, so choose a start date that fits your filing plan.</p>
+        <p style="margin-top:1.5rem;"><a href="https://spanish-healthinsurance.com/get-a-quote/?utm_source=myspanishdnv&amp;utm_medium=referral&amp;utm_campaign=dnv_health_insurance&amp;utm_content=insurance_page_how_it_works" class="btn-primary" rel="noopener">Start with a quote →</a></p>
+      </div>
+    </div>
+  </section>
+
   <!-- EVIDENCING AND FAMILY -->
   <section class="light-section">
     <div class="section-inner">
@@ -558,7 +617,25 @@
         <p>For public cover, the evidence is your Social Security registration and healthcare entitlement. Your case manager confirms which documents apply to your route.</p>
 
         <h2>Couples, children and family cover</h2>
-        <p>Family members included in your application also need healthcare cover in Spain — public cover, including documented entitlement as a beneficiary where that applies, or private health insurance. With private health insurance, a family policy that names each person is common. Children are usually less expensive to insure than adults.</p>
+        <p id="family">Family members included in your application also need healthcare cover in Spain — public cover, including documented entitlement as a beneficiary where that applies, or private health insurance. With private health insurance, a family policy that names each person is common. Children are usually less expensive to insure than adults.</p>
+        <h3>One quotation for the household</h3>
+        <p>You can request one quote covering your partner and children together. Each person is named on the policy and receives their own certificate, and the quotation shows the premium for everyone included.</p>
+        <h3>When a family member has public cover</h3>
+        <p>Not everyone in a family needs the same type of cover. A family member who is documented as a beneficiary of your Spanish Social Security cover may already meet the requirement, while others need private health insurance. Each person needs qualifying cover for the application.</p>
+        <h3>Children joining later</h3>
+        <p>If a child joins you after your own application, their healthcare cover needs to be in place when they are added. A child can usually be added to an existing family policy; ask for a quote for the new member before you file.</p>
+        <p><a href="https://spanish-healthinsurance.com/get-a-quote/?utm_source=myspanishdnv&amp;utm_medium=referral&amp;utm_campaign=dnv_health_insurance&amp;utm_content=insurance_page_family" rel="noopener" style="font-weight:600;">Get a family quote →</a></p>
+
+        <h2>What affects the price of your quote</h2>
+        <p>There is no single price for DNV health insurance. Your premium depends on:</p>
+        <ul>
+          <li>the age of each person included;</li>
+          <li>the plan and cover level you choose;</li>
+          <li>how many people the policy covers;</li>
+          <li>where in Spain you live, for some plans;</li>
+          <li>the payment arrangement — for visa applications, the first year is paid in advance.</li>
+        </ul>
+        <p>A personalised quotation shows the exact premium for your household before you commit to anything.</p>
 
         <h2>Policy start dates and application documents</h2>
         <p>Taking out a policy usually happens in stages: the insurer accepts your application (sometimes after health questions), you pay the first premium, the policy documents and a certificate are issued, and cover starts on the policy start date. A quote, or an application still being processed, is not evidence of cover — for a DNV application the policy must already be in force when you apply.</p>
@@ -566,7 +643,9 @@
         <p>Keep your healthcare cover in place for as long as you hold the authorisation — you will need to show it again when you renew. If you later want to change insurer or plan, check three things first: the cancellation terms of your current policy (notice periods, minimum terms and any refund rules), that the new insurer has accepted you and issued the replacement policy, and that the replacement also meets the conditions above. Only end the old policy once the new one is in force, so qualifying cover continues without a gap.</p>
 
         <h2>Already living in Spain?</h2>
-        <p>Private health insurance is optional for many residents who already have public cover, but it can offer faster access to specialists and a wider choice of doctors. You can request a quote at any time.</p>
+        <p>Private health insurance is optional for many residents who already have public cover, but it can offer faster access to specialists and a wider choice of doctors. You can request a quote at any time — see <a href="/blog/private-health-insurance-spain/">private health insurance in Spain</a>.</p>
+        <h3>Renewing your DNV with private cover</h3>
+        <p>When you renew, you show healthcare cover again. Check that your policy runs past your renewal date and still has no co-payments or waiting periods, and follow the switching checks above if you change insurer. Our <a href="/renewal/how-to-renew/">renewal guide</a> covers the rest of the renewal.</p>
       </div>
     </div>
   </section>
@@ -650,6 +729,34 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
+            Who arranges the health insurance?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">Our insurance partner Spanish Health Insurance quotes and arranges the policy, and Sanitas is the insurer that accepts you and issues the policy. We explain what the DNV accepts and, if you use our visa service, prepare your visa application. Premiums are separate from our visa service fees.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Do I pay for the first year up front?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">For visa applications, the first year is paid in advance. Sanitas supplies an individual certificate and, where applicable, a separate receipt showing payment. Confirm the requirements for your application before choosing a payment arrangement.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What documents will I receive?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">You receive your policy documents and an individual certificate for each insured person, showing the insured person's identity, policy details, cover dates and relevant cover information, plus a separate receipt where applicable.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can I add my children to the policy later?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">A child can usually be added to an existing family policy. If the child is joining your DNV application later, their healthcare cover needs to be in place when they are added, so request a quote for them before you file.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
             How much does private health insurance for the DNV cost?
             <span class="faq-icon" aria-hidden="true">+</span>
           </button>
@@ -717,6 +824,8 @@
     <div class="related-inner">
       <p class="related-label">Keep reading</p>
       <div class="related-pills">
+        <a href="/blog/private-health-insurance-spain/" class="related-pill">Private health insurance in Spain</a>
+        <a href="/renewal/how-to-renew/" class="related-pill">Renewing your DNV</a>
         <a href="/requirements/" class="related-pill">All DNV requirements</a>
         <a href="/how-it-works/" class="related-pill">How it works</a>
         <a href="/application-process/processing-time/" class="related-pill">Processing times</a>

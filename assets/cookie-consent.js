@@ -232,6 +232,10 @@
       gtagSafe('event', 'book_call_cta_click', { link_url: href, link_text: text, page_path: path });
     } else if (/#calendar(?:$|\?)/.test(href)) {
       gtagSafe('event', 'view_booking_calendar', { page_path: path });
+    } else if (/spanish-healthinsurance\.com\/get-a-quote/i.test(href)) {
+      // A click through to the SHI quote form, not a lead: don't mark it as a key event in GA4.
+      var placement = (href.match(/[?&]utm_content=([^&#]*)/) || [])[1] || '';
+      gtagSafe('event', 'insurance_quote_click', { link_url: href, link_text: text, page_path: path, placement: placement });
     } else if (/^mailto:/i.test(href)) {
       gtagSafe('event', 'email_contact_click', { link_url: href, page_path: path });
     }

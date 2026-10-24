@@ -207,16 +207,37 @@
     else { (window.dataLayer = window.dataLayer || []).push(arguments); }
   }
 
-  // When the visitor accepts, upgrade Consent Mode to granted.
-  window.addEventListener('cookieConsentGranted', function () {
+  function grantConsent() {
     gtagSafe('consent', 'update', {
       'ad_storage': 'granted',
       'ad_user_data': 'granted',
       'ad_personalization': 'granted',
       'analytics_storage': 'granted'
     });
+  }
+
+  // Reads the choice stored by the banner above (same key and expiry rules).
+  function analyticsGranted() {
+    try {
+      var stored = JSON.parse(localStorage.getItem('msdnv_cookie_consent') || 'null');
+      return !!stored && stored.value === 'granted' && new Date(stored.expires) >= new Date();
+    } catch (e) { return false; }
+  }
+
+  // When the visitor accepts, upgrade Consent Mode to granted.
+  window.addEventListener('cookieConsentGranted', grantConsent);
+  // Returning visitors: the banner's init() dispatches cookieConsentGranted before this
+  // listener exists, so apply a stored acceptance here as well.
+  if (analyticsGranted()) grantConsent();
+  // On decline (including withdrawing an earlier acceptance via "Cookie preferences"), return to denied.
+  window.addEventListener('cookieConsentDenied', function () {
+    gtagSafe('consent', 'update', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied'
+    });
   });
-  // On decline we simply leave the denied default in place (no action needed).
 
   // ── Conversion event tracking (delegated; fires under Consent Mode either way) ──
   document.addEventListener('click', function (e) {
@@ -234,6 +255,8 @@
       gtagSafe('event', 'view_booking_calendar', { page_path: path });
     } else if (/spanish-healthinsurance\.com\/get-a-quote/i.test(href)) {
       // A click through to the SHI quote form, not a lead: don't mark it as a key event in GA4.
+      // Sent only after analytics consent; the UTM parameters still carry attribution to SHI.
+      if (!analyticsGranted()) return;
       var placement = (href.match(/[?&]utm_content=([^&#]*)/) || [])[1] || '';
       gtagSafe('event', 'insurance_quote_click', { link_url: href, link_text: text, page_path: path, placement: placement });
     } else if (/^mailto:/i.test(href)) {

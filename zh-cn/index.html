@@ -917,9 +917,35 @@
   </style>
 <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
 <style>/* locale homepage candidate */
-.lang-switch{display:flex;flex-wrap:wrap;gap:.35rem .8rem;font-size:.85rem;margin:0 0 1.25rem;position:relative;z-index:2}
-.lang-switch a{color:inherit;opacity:.85;text-decoration:underline;text-underline-offset:2px}
-.lang-switch a[aria-current]{opacity:1;font-weight:700;text-decoration:none}
+.hero-label,.hero h1,.hero-sub,.hero-actions,.hero-stats{animation:none!important;opacity:1!important;transform:none!important}
+.hero h1{font-size:clamp(1.9rem,3.6vw,3.3rem);line-height:1.12;margin-bottom:1.1rem}
+.hero-sub{margin-bottom:1.1rem}
+.lp-hero-offer{font-size:1rem;line-height:1.55;margin:0 0 1.4rem;max-width:640px}
+.lp-hero-offer strong{color:#facf39}
+@media (max-width:768px){.hero{padding-top:7.6rem}.hero-label{display:none}.hero h1{font-size:clamp(1.45rem,6.2vw,1.9rem);margin-bottom:.8rem}.hero-sub{font-size:.95rem;line-height:1.55;margin-bottom:.8rem}.lp-hero-offer{font-size:.92rem;margin-bottom:1rem}.lang-menu{margin-bottom:.8rem}}
+.lp-card .en-note{color:#4a5568;opacity:1}
+.light-section .en-note{color:#4a5568;opacity:1}
+.nav-cta{white-space:nowrap}
+.nav-desktop{gap:1.4rem!important}
+.nav-desktop a:not(.nav-cta){font-size:.78rem;letter-spacing:.06em}
+nav .nav-logo img{max-height:64px;width:auto}
+.lang-menu{position:relative;z-index:5;margin:0 0 1.1rem;max-width:720px}
+.lang-menu summary{list-style:none;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.55rem 1rem;border:1px solid rgba(255,255,255,.35);border-radius:999px;font-size:1rem;font-weight:600;cursor:pointer;color:#fff;background:rgba(255,255,255,.06)}
+.lang-menu summary::-webkit-details-marker{display:none}
+.lang-menu summary::after{content:"▾";font-size:.85rem;opacity:.8}
+.lang-menu[open] summary::after{content:"▴"}
+.lang-menu summary:focus-visible,.lang-menu a:focus-visible{outline:3px solid #facf39;outline-offset:2px}
+.lang-list{list-style:none;margin:.5rem 0 0;padding:.5rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.35rem;background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.lang-list a{display:flex;flex-direction:column;justify-content:center;min-height:52px;padding:.5rem .8rem;border-radius:10px;color:#0c1930;text-decoration:none;font-size:1.05rem;font-weight:600;line-height:1.3}
+.lang-list a{align-items:flex-start}
+.lang-list a .ln{unicode-bidi:isolate}
+.lang-list a small{font-size:.8rem;font-weight:400;color:#4a5568}
+.light-section .btn-secondary{color:#0c1930;border-color:rgba(12,25,48,.45)}
+.light-section .btn-secondary:hover{background:#0c1930;color:#fff}
+.lang-list a:hover{background:#eef2f7}
+.lang-list a[aria-current]{background:#0c1930;color:#fff}
+.lang-list a[aria-current] small{color:#dce3ed}
+@media (max-width:480px){.lang-list{grid-template-columns:1fr 1fr}.lang-list a{font-size:1rem;padding:.5rem .6rem}}
 [dir=rtl] .skip-link{left:auto;right:auto;clip-path:inset(50%)}
 [dir=rtl] .skip-link:focus{left:auto;right:1rem;clip-path:none}
 .en-note{display:inline-block;font-size:.78rem;font-weight:500;opacity:.85;margin-inline-start:.35rem}
@@ -936,6 +962,8 @@
 .footer-heading{white-space:normal;overflow-wrap:anywhere}
 .footer-heading .en-note{display:block;margin-inline-start:0;text-transform:none;letter-spacing:0}
 .footer-col{min-width:0}
+.footer-logo img{max-width:100%;height:auto}
+@media (max-width:640px){.footer-grid{grid-template-columns:1fr}} /* same rule as the separate EN fix 2b0f632 */
 </style>
 </head>
 <body>
@@ -952,7 +980,7 @@
       <li><a href="/requirements/health-insurance-requirement/" hreflang="en">医疗保险</a></li>
       <li><a href="/how-it-works/" hreflang="en">办理流程</a></li>
       <li><a href="/faq/" hreflang="en">常见问题</a></li>
-      <li><a href="https://dashboard.platinumlegalspain.com/dnv" class="nav-cta" hreflang="en" rel="noopener">开始我的数字游民签证申请</a></li>
+      <li><a href="https://dashboard.platinumlegalspain.com/dnv" class="nav-cta" hreflang="en" rel="noopener">立即申请</a></li>
     </ul>
   </nav>
   <div class="mobile-menu" id="mobileMenu">
@@ -983,10 +1011,11 @@
   <main id="main">
 
   <section class="hero" aria-labelledby="hero-heading">
-    <div class="lang-switch" role="navigation" aria-label="语言"><a href="/" hreflang="en" lang="en">English</a> <a href="/es/" hreflang="es" lang="es">Español</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a> <a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> <a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN" aria-current="page">简体中文</a> <a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文（台灣）</a> <a href="/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/ar/" hreflang="ar" lang="ar">العربية</a> <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/fa/" hreflang="fa" lang="fa">فارسی</a></div>
+    <div class="lang-nav" role="navigation" aria-label="语言"><details class="lang-menu"><summary aria-label="语言: 简体中文（中国大陆）"><span aria-hidden="true">🌐</span> 简体中文（中国大陆）</summary><ul class="lang-list" role="list"><li><a href="/" hreflang="en"><span class="ln" lang="en" dir="ltr">English</span><small dir="ltr">English</small></a></li><li><a href="/es/" hreflang="es"><span class="ln" lang="es" dir="ltr">Español</span><small dir="ltr">Spanish</small></a></li><li><a href="/fr/" hreflang="fr"><span class="ln" lang="fr" dir="ltr">Français</span><small dir="ltr">French</small></a></li><li><a href="/pt-br/" hreflang="pt-BR"><span class="ln" lang="pt-BR" dir="ltr">Português (Brasil)</span><small dir="ltr">Portuguese (Brazil)</small></a></li><li><a href="/zh-cn/" hreflang="zh-CN" aria-current="true"><span class="ln" lang="zh-CN" dir="ltr">简体中文</span><small dir="ltr">中国大陆 · Mainland China</small></a></li><li><a href="/zh-tw/" hreflang="zh-TW"><span class="ln" lang="zh-TW" dir="ltr">繁體中文</span><small dir="ltr">台灣 · Taiwan</small></a></li><li><a href="/ru/" hreflang="ru"><span class="ln" lang="ru" dir="ltr">Русский</span><small dir="ltr">Russian</small></a></li><li><a href="/ar/" hreflang="ar"><span class="ln" lang="ar" dir="rtl">العربية</span><small dir="ltr">Arabic</small></a></li><li><a href="/tr/" hreflang="tr"><span class="ln" lang="tr" dir="ltr">Türkçe</span><small dir="ltr">Turkish</small></a></li><li><a href="/fa/" hreflang="fa"><span class="ln" lang="fa" dir="rtl">فارسی</span><small dir="ltr">Persian</small></a></li></ul></details></div>
     <p class="hero-label">在西班牙生活 · 远程工作 · 合法合规</p>
     <h1 id="hero-heading">2027 年移居西班牙：数字游民签证申请支持</h1>
     <p class="hero-sub">为远程雇员、自由职业者及其家人提供申请协助。了解服务内容，并选择适合您的申请途径。</p>
+    <p class="lp-hero-offer"><strong>数字游民签证申请：</strong> 1,899 欧元，分三期支付（500 欧元 / 500 欧元 / 899 欧元）</p>
     <div class="hero-actions">
       <a href="https://dashboard.platinumlegalspain.com/dnv" class="btn-primary" hreflang="en" rel="noopener">开始我的数字游民签证申请</a><span class="en-note">(以英语打开)</span>
       <a href="#services" class="btn-secondary">查看服务内容</a>
@@ -1006,10 +1035,10 @@
     <div class="section-inner">
       <h2 class="section-title" id="s2">选择您的申请服务</h2>
       <div class="lp-cards">
-        <div class="lp-card"><h3>数字游民签证申请</h3><p>适用于首次申请的远程雇员和自由职业者。</p><p><strong>1,899 欧元，分三期支付（500 欧元 / 500 欧元 / 899 欧元）</strong></p><a href="/services/digital-nomad-visa-application/" hreflang="en">详情</a><span class="en-note">(以英语打开)</span></div>
-        <div class="lp-card"><h3>家庭成员申请</h3><p>携伴侣和子女同行。我们会根据合并收入门槛核查您的家庭收入，并为您的家庭单独报价。</p><a href="/services/family-application/" hreflang="en">详情</a><span class="en-note">(以英语打开)</span></div>
-        <div class="lp-card"><h3>远程工作居留续签</h3><p>续签您以数字游民身份已持有的居留许可。</p><p><strong>999 欧元，分两期支付（400 欧元 / 599 欧元）</strong></p><a href="/services/digital-nomad-visa-renewal/" hreflang="en">详情</a><span class="en-note">(以英语打开)</span></div>
-        <div class="lp-card"><h3>拒签后续协助</h3><p>收到拒签决定？我们会评估该决定及您可选择的方案。任何后续工作将与您另行商定。</p><a href="/services/appeal-rejected-dnv/" hreflang="en">详情</a><span class="en-note">(以英语打开)</span></div>
+        <div class="lp-card"><h3>数字游民签证申请</h3><p>适用于首次申请的远程雇员和自由职业者。</p><p><strong>1,899 欧元，分三期支付（500 欧元 / 500 欧元 / 899 欧元）</strong></p><div><a href="/services/digital-nomad-visa-application/" hreflang="en">详情</a><span class="en-note">(以英语打开)</span></div></div>
+        <div class="lp-card"><h3>家庭成员申请</h3><p>携伴侣和子女同行。我们会根据合并收入门槛核查您的家庭收入，并为您的家庭单独报价。</p><div><a href="/services/family-application/" hreflang="en">详情</a><span class="en-note">(以英语打开)</span></div></div>
+        <div class="lp-card"><h3>远程工作居留续签</h3><p>续签您以数字游民身份已持有的居留许可。</p><p><strong>999 欧元，分两期支付（400 欧元 / 599 欧元）</strong></p><div><a href="/services/digital-nomad-visa-renewal/" hreflang="en">查看续签服务</a><span class="en-note">(以英语打开)</span></div></div>
+        <div class="lp-card"><h3>拒签后续协助</h3><p>收到拒签决定？我们会评估该决定及您可选择的方案。任何后续工作将与您另行商定。</p><div><a href="/services/appeal-rejected-dnv/" hreflang="en">详情</a><span class="en-note">(以英语打开)</span></div></div>
       </div>
     </div>
   </section>
@@ -1034,7 +1063,7 @@
   <section class="light-section" aria-labelledby="s5">
     <div class="section-inner">
       <h2 class="section-title" id="s5">规划 2027 年移居计划</h2>
-      <ul class="lp-list"><li>自 2027年1月1日起，单人申请者请按每月 3,001 欧元进行规划。这是我们根据西班牙 2027 年最低工资（每年 36,008 欧元）的 200% 计算得出的月度等值金额。在 2026年12月31日之前，该标准为 2,849 欧元。</li><li>家庭成员会提高收入门槛：自 2027年1月1日起，夫妻／伴侣需每月 4,126 欧元，四口之家需每月 4,877 欧元。</li><li>仅满足收入门槛并不代表您符合申请资格。如需了解于 2026 年提交、于 2027 年作出决定的申请将如何评估，请咨询我们。</li></ul>
+      <ul class="lp-list"><li>自 2027年1月1日起，单人申请者请按每月 3,001 欧元进行规划。这是我们根据西班牙 2027 年最低工资（每年 36,008 欧元）的 200% 计算得出的月度等值金额。在 2026年12月31日之前，该标准为 2,849 欧元。</li><li>家庭成员会提高收入门槛：自 2027年1月1日起，夫妻／伴侣需每月 4,126 欧元，四口之家需每月 4,877 欧元。</li><li>仅满足收入门槛并不代表您符合申请资格。如需了解于 2026 年提交、于 2027 年作出决定的申请将如何评估，请向我们询问。</li></ul>
       <div class="lp-actions"><a href="/blog/moving-to-spain-digital-nomad-visa/" hreflang="en">阅读 2027 年移居指南</a><span class="en-note">(以英语打开)</span> <a href="/requirements/income-requirements/" hreflang="en">收入要求</a><span class="en-note">(以英语打开)</span></div>
     </div>
   </section>
@@ -1050,9 +1079,9 @@
   <section class="light-section" aria-labelledby="s7">
     <div class="section-inner">
       <h2 class="section-title" id="s7">申请进度与客户登录</h2>
-      <p class="section-body">您的申请在我们与 Platinum Legal Spain 共同运营的在线门户中进行管理。该门户为英文界面。如需了解您的案件可使用哪些语言办理，请咨询我们。</p>
+      <p class="section-body">您的申请在我们与 Platinum Legal Spain 共同运营的在线门户中进行管理。该门户为英文界面。如需了解您的案件可使用哪些语言办理，请向我们询问。</p>
 
-      <div class="lp-actions"><a href="https://dashboard.platinumlegalspain.com/login-dashboard" class="btn-secondary" hreflang="en" rel="noopener">客户登录</a><span class="en-note">(以英语打开)</span></div>
+      <div class="lp-actions"><a href="https://dashboard.platinumlegalspain.com/login-dashboard" class="btn-secondary" hreflang="en" rel="noopener">客户登录</a><span class="en-note">(以英语打开)</span> <a href="/contact/" class="btn-primary" hreflang="en">提交书面询问</a><span class="en-note">(以英语打开)</span></div>
     </div>
   </section>
 

@@ -917,9 +917,35 @@
   </style>
 <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
 <style>/* locale homepage candidate */
-.lang-switch{display:flex;flex-wrap:wrap;gap:.35rem .8rem;font-size:.85rem;margin:0 0 1.25rem;position:relative;z-index:2}
-.lang-switch a{color:inherit;opacity:.85;text-decoration:underline;text-underline-offset:2px}
-.lang-switch a[aria-current]{opacity:1;font-weight:700;text-decoration:none}
+.hero-label,.hero h1,.hero-sub,.hero-actions,.hero-stats{animation:none!important;opacity:1!important;transform:none!important}
+.hero h1{font-size:clamp(1.9rem,3.6vw,3.3rem);line-height:1.12;margin-bottom:1.1rem}
+.hero-sub{margin-bottom:1.1rem}
+.lp-hero-offer{font-size:1rem;line-height:1.55;margin:0 0 1.4rem;max-width:640px}
+.lp-hero-offer strong{color:#facf39}
+@media (max-width:768px){.hero{padding-top:7.6rem}.hero-label{display:none}.hero h1{font-size:clamp(1.45rem,6.2vw,1.9rem);margin-bottom:.8rem}.hero-sub{font-size:.95rem;line-height:1.55;margin-bottom:.8rem}.lp-hero-offer{font-size:.92rem;margin-bottom:1rem}.lang-menu{margin-bottom:.8rem}}
+.lp-card .en-note{color:#4a5568;opacity:1}
+.light-section .en-note{color:#4a5568;opacity:1}
+.nav-cta{white-space:nowrap}
+.nav-desktop{gap:1.4rem!important}
+.nav-desktop a:not(.nav-cta){font-size:.78rem;letter-spacing:.06em}
+nav .nav-logo img{max-height:64px;width:auto}
+.lang-menu{position:relative;z-index:5;margin:0 0 1.1rem;max-width:720px}
+.lang-menu summary{list-style:none;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.55rem 1rem;border:1px solid rgba(255,255,255,.35);border-radius:999px;font-size:1rem;font-weight:600;cursor:pointer;color:#fff;background:rgba(255,255,255,.06)}
+.lang-menu summary::-webkit-details-marker{display:none}
+.lang-menu summary::after{content:"▾";font-size:.85rem;opacity:.8}
+.lang-menu[open] summary::after{content:"▴"}
+.lang-menu summary:focus-visible,.lang-menu a:focus-visible{outline:3px solid #facf39;outline-offset:2px}
+.lang-list{list-style:none;margin:.5rem 0 0;padding:.5rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.35rem;background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.lang-list a{display:flex;flex-direction:column;justify-content:center;min-height:52px;padding:.5rem .8rem;border-radius:10px;color:#0c1930;text-decoration:none;font-size:1.05rem;font-weight:600;line-height:1.3}
+.lang-list a{align-items:flex-start}
+.lang-list a .ln{unicode-bidi:isolate}
+.lang-list a small{font-size:.8rem;font-weight:400;color:#4a5568}
+.light-section .btn-secondary{color:#0c1930;border-color:rgba(12,25,48,.45)}
+.light-section .btn-secondary:hover{background:#0c1930;color:#fff}
+.lang-list a:hover{background:#eef2f7}
+.lang-list a[aria-current]{background:#0c1930;color:#fff}
+.lang-list a[aria-current] small{color:#dce3ed}
+@media (max-width:480px){.lang-list{grid-template-columns:1fr 1fr}.lang-list a{font-size:1rem;padding:.5rem .6rem}}
 [dir=rtl] .skip-link{left:auto;right:auto;clip-path:inset(50%)}
 [dir=rtl] .skip-link:focus{left:auto;right:1rem;clip-path:none}
 .en-note{display:inline-block;font-size:.78rem;font-weight:500;opacity:.85;margin-inline-start:.35rem}
@@ -936,6 +962,8 @@
 .footer-heading{white-space:normal;overflow-wrap:anywhere}
 .footer-heading .en-note{display:block;margin-inline-start:0;text-transform:none;letter-spacing:0}
 .footer-col{min-width:0}
+.footer-logo img{max-width:100%;height:auto}
+@media (max-width:640px){.footer-grid{grid-template-columns:1fr}} /* same rule as the separate EN fix 2b0f632 */
 </style>
 </head>
 <body>
@@ -952,7 +980,7 @@
       <li><a href="/requirements/health-insurance-requirement/" hreflang="en">التأمين الصحي</a></li>
       <li><a href="/how-it-works/" hreflang="en">الإجراءات</a></li>
       <li><a href="/faq/" hreflang="en">الأسئلة الشائعة</a></li>
-      <li><a href="https://dashboard.platinumlegalspain.com/dnv" class="nav-cta" hreflang="en" rel="noopener">ابدأ طلب تأشيرة الرحّالة الرقميين</a></li>
+      <li><a href="https://dashboard.platinumlegalspain.com/dnv" class="nav-cta" hreflang="en" rel="noopener">قدّم طلبك</a></li>
     </ul>
   </nav>
   <div class="mobile-menu" id="mobileMenu">
@@ -983,10 +1011,11 @@
   <main id="main">
 
   <section class="hero" aria-labelledby="hero-heading">
-    <div class="lang-switch" role="navigation" aria-label="اللغة"><a href="/" hreflang="en" lang="en">English</a> <a href="/es/" hreflang="es" lang="es">Español</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a> <a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> <a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a> <a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文（台灣）</a> <a href="/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/ar/" hreflang="ar" lang="ar" aria-current="page">العربية</a> <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/fa/" hreflang="fa" lang="fa">فارسی</a></div>
+    <div class="lang-nav" role="navigation" aria-label="اللغة"><details class="lang-menu"><summary aria-label="اللغة: العربية"><span aria-hidden="true">🌐</span> العربية</summary><ul class="lang-list" role="list"><li><a href="/" hreflang="en"><span class="ln" lang="en" dir="ltr">English</span><small dir="ltr">English</small></a></li><li><a href="/es/" hreflang="es"><span class="ln" lang="es" dir="ltr">Español</span><small dir="ltr">Spanish</small></a></li><li><a href="/fr/" hreflang="fr"><span class="ln" lang="fr" dir="ltr">Français</span><small dir="ltr">French</small></a></li><li><a href="/pt-br/" hreflang="pt-BR"><span class="ln" lang="pt-BR" dir="ltr">Português (Brasil)</span><small dir="ltr">Portuguese (Brazil)</small></a></li><li><a href="/zh-cn/" hreflang="zh-CN"><span class="ln" lang="zh-CN" dir="ltr">简体中文</span><small dir="ltr">中国大陆 · Mainland China</small></a></li><li><a href="/zh-tw/" hreflang="zh-TW"><span class="ln" lang="zh-TW" dir="ltr">繁體中文</span><small dir="ltr">台灣 · Taiwan</small></a></li><li><a href="/ru/" hreflang="ru"><span class="ln" lang="ru" dir="ltr">Русский</span><small dir="ltr">Russian</small></a></li><li><a href="/ar/" hreflang="ar" aria-current="true"><span class="ln" lang="ar" dir="rtl">العربية</span><small dir="ltr">Arabic</small></a></li><li><a href="/tr/" hreflang="tr"><span class="ln" lang="tr" dir="ltr">Türkçe</span><small dir="ltr">Turkish</small></a></li><li><a href="/fa/" hreflang="fa"><span class="ln" lang="fa" dir="rtl">فارسی</span><small dir="ltr">Persian</small></a></li></ul></details></div>
     <p class="hero-label">عِش في إسبانيا · اعمل عن بُعد · بشكل قانوني</p>
     <h1 id="hero-heading">انتقل إلى إسبانيا في 2027 مع دعم طلب تأشيرة الرحّالة الرقميين</h1>
     <p class="hero-sub">مساعدة في تقديم الطلب للموظفين عن بُعد والمهنيين المستقلين وعائلاتهم. تعرّف على ما تشمله الخدمة وكيف تبدأ.</p>
+    <p class="lp-hero-offer"><strong>طلب تأشيرة الرحّالة الرقميين:</strong> 1,899 يورو، تُدفع على ثلاث مراحل (500 يورو / 500 يورو / 899 يورو)</p>
     <div class="hero-actions">
       <a href="https://dashboard.platinumlegalspain.com/dnv" class="btn-primary" hreflang="en" rel="noopener">ابدأ طلب تأشيرة الرحّالة الرقميين</a><span class="en-note">(يفتح باللغة الإنجليزية)</span>
       <a href="#services" class="btn-secondary">اطّلع على ما تشمله الخدمة</a>
@@ -1006,10 +1035,10 @@
     <div class="section-inner">
       <h2 class="section-title" id="s2">اختر الخدمة المناسبة</h2>
       <div class="lp-cards">
-        <div class="lp-card"><h3>طلب تأشيرة الرحّالة الرقميين</h3><p>للموظفين عن بُعد والمهنيين المستقلين الذين يتقدّمون بالطلب لأول مرة.</p><p><strong>1,899 يورو، تُدفع على ثلاث مراحل (500 يورو / 500 يورو / 899 يورو)</strong></p><a href="/services/digital-nomad-visa-application/" hreflang="en">التفاصيل</a><span class="en-note">(يفتح باللغة الإنجليزية)</span></div>
-        <div class="lp-card"><h3>طلبات أفراد العائلة</h3><p>اصطحب شريك حياتك وأطفالك معك. نتحقّق من دخل أسرتك مقارنةً بالحد المشترك المطلوب، ونقدّم لك عرض سعر خاصًا بأسرتك.</p><a href="/services/family-application/" hreflang="en">التفاصيل</a><span class="en-note">(يفتح باللغة الإنجليزية)</span></div>
-        <div class="lp-card"><h3>تجديد إقامة العمل عن بُعد</h3><p>جدّد تصريح إقامة تحمله بالفعل بصفتك رحّالة رقميًا.</p><p><strong>999 يورو، تُدفع على مرحلتين (400 يورو / 599 يورو)</strong></p><a href="/services/digital-nomad-visa-renewal/" hreflang="en">التفاصيل</a><span class="en-note">(يفتح باللغة الإنجليزية)</span></div>
-        <div class="lp-card"><h3>المساعدة بعد رفض الطلب</h3><p>هل تلقّيت قرارًا بالرفض؟ نقيّم القرار والخيارات المتاحة لك. ويُتّفق معك بشكل منفصل على أي عمل لاحق.</p><a href="/services/appeal-rejected-dnv/" hreflang="en">التفاصيل</a><span class="en-note">(يفتح باللغة الإنجليزية)</span></div>
+        <div class="lp-card"><h3>طلب تأشيرة الرحّالة الرقميين</h3><p>للموظفين عن بُعد والمهنيين المستقلين الذين يتقدّمون بالطلب لأول مرة.</p><p><strong>1,899 يورو، تُدفع على ثلاث مراحل (500 يورو / 500 يورو / 899 يورو)</strong></p><div><a href="/services/digital-nomad-visa-application/" hreflang="en">التفاصيل</a><span class="en-note">(يفتح باللغة الإنجليزية)</span></div></div>
+        <div class="lp-card"><h3>طلبات أفراد العائلة</h3><p>اصطحب شريك حياتك وأطفالك معك. نتحقّق من دخل أسرتك مقارنةً بالحد المشترك المطلوب، ونقدّم لك عرض سعر خاصًا بأسرتك.</p><div><a href="/services/family-application/" hreflang="en">التفاصيل</a><span class="en-note">(يفتح باللغة الإنجليزية)</span></div></div>
+        <div class="lp-card"><h3>تجديد إقامة العمل عن بُعد</h3><p>جدّد تصريح إقامة تحمله بالفعل بصفتك رحّالة رقميًا.</p><p><strong>999 يورو، تُدفع على مرحلتين (400 يورو / 599 يورو)</strong></p><div><a href="/services/digital-nomad-visa-renewal/" hreflang="en">اطّلع على خدمة التجديد</a><span class="en-note">(يفتح باللغة الإنجليزية)</span></div></div>
+        <div class="lp-card"><h3>المساعدة بعد رفض الطلب</h3><p>هل تلقّيت قرارًا بالرفض؟ نقيّم القرار والخيارات المتاحة لك. ويُتّفق معك بشكل منفصل على أي عمل لاحق.</p><div><a href="/services/appeal-rejected-dnv/" hreflang="en">التفاصيل</a><span class="en-note">(يفتح باللغة الإنجليزية)</span></div></div>
       </div>
     </div>
   </section>
@@ -1052,7 +1081,7 @@
       <h2 class="section-title" id="s7">ملفك ودخول العملاء</h2>
       <p class="section-body">يُدار طلبك عبر بوابتنا الإلكترونية، التي نديرها بالتعاون مع Platinum Legal Spain، والبوابة باللغة الإنجليزية. اسألنا عن اللغات التي يمكن متابعة ملفك بها.</p>
 
-      <div class="lp-actions"><a href="https://dashboard.platinumlegalspain.com/login-dashboard" class="btn-secondary" hreflang="en" rel="noopener">دخول العملاء</a><span class="en-note">(يفتح باللغة الإنجليزية)</span></div>
+      <div class="lp-actions"><a href="https://dashboard.platinumlegalspain.com/login-dashboard" class="btn-secondary" hreflang="en" rel="noopener">دخول العملاء</a><span class="en-note">(يفتح باللغة الإنجليزية)</span> <a href="/contact/" class="btn-primary" hreflang="en">أرسل استفسارًا مكتوبًا</a><span class="en-note">(يفتح باللغة الإنجليزية)</span></div>
     </div>
   </section>
 

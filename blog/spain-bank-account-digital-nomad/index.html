@@ -291,6 +291,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -435,7 +436,7 @@
 
         <p>Spain has a large banking sector. For English-speaking Digital Nomad Visa holders, the following are the most practical options.</p>
 
-        <table class="bank-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Which banks to consider (table; scrolls sideways on small screens)"><table class="bank-table">
           <thead>
             <tr>
               <th>Bank</th>
@@ -482,7 +483,7 @@
               <td>Interim account — multi-currency, instant setup</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <h3>BBVA</h3>
         <p>BBVA is widely regarded as having the most English-friendly digital experience of the traditional Spanish banks. Their app is available in English and their online account opening process is relatively streamlined. For applicants who prefer to minimise branch visits, BBVA is usually the first recommendation. You may still need to visit a branch to verify original documents, but the initial steps can be completed online.</p>

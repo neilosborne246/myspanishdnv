@@ -289,6 +289,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -406,7 +407,7 @@
 
         <p>The monthly contribution rates for 2026 are set by the Spanish government and are as follows:</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="How much does the Convenio Especial cost? (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Age group</th>
@@ -426,7 +427,7 @@
               <td>approx. €1,884/year</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>Each applicant pays their own contribution — dependants are not automatically included and must apply and pay separately. The contributions are paid directly to the INSS, typically by direct debit from a Spanish bank account.</p>
 
@@ -488,7 +489,7 @@
 
         <p>These are not mutually exclusive — some expats hold both. However, it is worth understanding the key differences before deciding which route suits your situation.</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Convenio Especial vs private health insurance (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Feature</th>
@@ -533,7 +534,7 @@
               <td>Can satisfy visa insurance requirement</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>The SNS is genuinely excellent for serious and acute medical care — hospital treatment, surgery, cancer care, and maternity services are of very high quality across most of Spain. Where it can be slower is for non-urgent specialist consultations, elective procedures, and certain diagnostics, where waiting lists in some regions can be lengthy.</p>
 

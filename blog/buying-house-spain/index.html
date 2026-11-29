@@ -283,6 +283,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -409,7 +410,7 @@
 
         <p>This is the figure that catches many buyers off guard. Spanish property purchase taxes and fees add <strong>10–12%</strong> to the purchase price. This is significantly more than the UK (where SDLT starts at 0–5% for most buyers) and must be budgeted for carefully.</p>
 
-        <table class="cost-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="The total cost of buying property in Spain (table; scrolls sideways on small screens)"><table class="cost-table">
           <thead>
             <tr>
               <th>Cost item</th>
@@ -454,7 +455,7 @@
               <td><strong>~12–14%</strong></td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>For a €300,000 resale property, this means budgeting an additional €30,000–36,000 on top of the purchase price. On a €500,000 property, additional costs reach €50,000–60,000. These figures are non-negotiable — they are taxes and fees, not optional.</p>
 

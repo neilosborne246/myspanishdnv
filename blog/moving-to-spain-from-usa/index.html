@@ -286,6 +286,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -446,7 +447,7 @@
 
         <p>The typical timeline from starting the process to arriving in Spain with your visa is <strong>3–6 months</strong>. The main stages and approximate timings:</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Timeline — how long does the Spain DNV take from the USA? (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Stage</th>
@@ -475,7 +476,7 @@
               <td>4–10 weeks after submission</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>Running the FBI check and medical certificate processes in parallel compresses the timeline considerably. The critical path is almost always the FBI check.</p>
 
@@ -512,7 +513,7 @@
 
         <p>Spain's cost of living is substantially lower than most major US cities. Indicative comparisons:</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Cost of living — Spain vs the USA (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Expense</th>
@@ -547,7 +548,7 @@
               <td>By quote</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <h2>Opening a Spanish bank account as a US citizen</h2>
 

@@ -305,6 +305,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px} @media (max-width:1024px){.blog-wrap-inner{grid-template-columns:minmax(0,1fr)}}</style>
 </head>
 <body>
 
@@ -449,7 +450,7 @@
 
         <h2>First 30 Days — Timeline Summary</h2>
 
-        <table class="timeline-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="First 30 Days — Timeline Summary (table; scrolls sideways on small screens)"><table class="timeline-table">
           <thead>
             <tr>
               <th>Timing</th>
@@ -499,7 +500,7 @@
               <td>You will receive a notification. Bring your appointment receipt.</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <h2>Common Mistakes in the First 30 Days</h2>
 

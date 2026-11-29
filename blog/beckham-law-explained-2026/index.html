@@ -307,6 +307,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -412,7 +413,7 @@
 
         <p>Numbers make this concrete. Consider an employed professional moving to Spain on the DNV with a salary of €80,000 per year.</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Why it matters — a worked example (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Scenario</th>
@@ -435,7 +436,7 @@
               <td>~€60,800</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>The annual saving on this salary is approximately <strong>€8,000</strong>. Over the six-year maximum duration of Beckham Law, that compounds to approximately <strong>€48,000</strong> — a significant sum for most families. For higher salaries, the saving is proportionally greater.</p>
 

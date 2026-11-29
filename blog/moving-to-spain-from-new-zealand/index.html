@@ -282,6 +282,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -454,7 +455,7 @@
 
         <p>The time zone gap between Spain and New Zealand is one of the most practically significant challenges for Kiwis working for NZ clients from Spain. Spain is typically <strong>11–13 hours behind New Zealand</strong>, depending on the time of year and the respective daylight saving periods.</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Time zones — the honest picture (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Time in New Zealand (NZT)</th>
@@ -484,7 +485,7 @@
               <td>10:00 pm Sunday</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>In practical terms: a morning standup meeting at 9am in Auckland requires you to be available at 9–10pm the previous evening in Spain. A 5pm meeting in Auckland means 5–6am in Spain. This is challenging. It is doable for those with strong client relationships and flexibility on both sides, but it requires a very deliberately adjusted schedule — working evenings in Spain and enjoying mornings and afternoons for Spanish life.</p>
 

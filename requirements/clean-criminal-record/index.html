@@ -337,6 +337,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -456,7 +457,7 @@
       <h2 class="section-title">How to obtain your apostilled criminal record certificate</h2>
       <p class="section-body">Below is a comprehensive guide for the most common applicant nationalities. The process varies significantly by country — issuing authority, apostille authority, typical timescales, and costs all differ. Click on your country for the specific steps you need to follow.</p>
 
-      <table class="country-table">
+      <div class="table-scroll" role="region" tabindex="0" aria-label="How to obtain your apostilled criminal record certificate (table; scrolls sideways on small screens)"><table class="country-table">
         <thead>
           <tr>
             <th>Country</th>
@@ -552,7 +553,7 @@
             <td>Same approach as UAE residents. Your home country certificate is the primary document required.</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
   </section>
 

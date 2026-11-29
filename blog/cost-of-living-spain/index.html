@@ -285,6 +285,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -377,7 +378,7 @@
 
         <p>Rent is, by far, the biggest driver of cost-of-living differences between Spanish cities. Grocery prices, restaurant meals, and utilities are broadly similar across Spain. Rent is not.</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Rent — the biggest variable (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>City</th>
@@ -427,7 +428,7 @@
               <td>€600–1,000</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>The rental market in Spain has tightened significantly in recent years, particularly in Madrid, Barcelona, and popular coastal cities. Supply constraints, tourism demand, and the growth of short-term rental platforms have all contributed to rising rents. The figures above reflect 2026 market conditions — budget at the higher end of each range for well-located, good-quality properties.</p>
 
@@ -455,7 +456,7 @@
 
         <h2>Utilities and internet</h2>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Utilities and internet (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Service</th>
@@ -476,7 +477,7 @@
               <td>€15–35</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>Spanish fibre broadband is excellent and extensively deployed — Spain has one of the highest rates of fibre-to-the-home penetration in Europe. Providers including Movistar, Vodafone, Orange, and MásMóvil compete aggressively on price, and 600Mbps–1Gbps symmetrical fibre packages are widely available for €40–60 per month. This matters for remote workers: Spain's internet infrastructure is genuinely world-class.</p>
 
@@ -506,7 +507,7 @@
           <div class="big-label">DNV minimum monthly income — comfortably liveable in most Spanish cities outside Madrid and Barcelona</div>
         </div>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Total monthly budgets by city (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>City</th>
@@ -546,7 +547,7 @@
               <td>€1,700–2,600</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>These budgets include rent, groceries, utilities, internet, mobile, transport, private health insurance, and a reasonable eating-out and leisure allowance. They do not include holidays, one-off purchases, or savings. For couples, shared fixed costs (rent, utilities, internet) make the per-person cost substantially lower than doubling a single-person budget.</p>
 

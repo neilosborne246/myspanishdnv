@@ -311,6 +311,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -437,7 +438,7 @@
 
         <h3>Approximate 1-bedroom apartment rents (2026)</h3>
 
-        <table class="budget-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Approximate 1-bedroom apartment rents (2026) (table; scrolls sideways on small screens)"><table class="budget-table">
           <thead>
             <tr>
               <th>City</th>
@@ -478,7 +479,7 @@
               <td>€600–900/mo</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>To find accommodation, the main platforms are <strong>Idealista.com</strong> (the dominant portal), <strong>Fotocasa.es</strong>, and local Facebook groups (Barcelona Housing, Madrid Expats, etc.). The rental market in Barcelona and Madrid is highly competitive — good flats go within hours. Budget above the minimum for the area you want and be prepared to move quickly.</p>
 
@@ -535,7 +536,7 @@
 
         <p>Here's how a solo digital nomad's monthly spending might look in Madrid at a comfortable but not extravagant level, before tax:</p>
 
-        <table class="budget-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="The full monthly budget — a sample breakdown (table; scrolls sideways on small screens)"><table class="budget-table">
           <thead>
             <tr>
               <th>Category</th>
@@ -553,7 +554,7 @@
             <tr><td class="cat-cell">Miscellaneous (household, clothing)</td><td>€150</td></tr>
             <tr class="total-row"><td>Total living costs (excluding health insurance)</td><td>~€2,260/month</td></tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>Add your health insurance premium and income tax on top of this. As an example, what gross income do you need to generate €2,350/month take-home in Madrid? With Beckham Law at 24%, you need approximately €3,100/month gross. Without Beckham Law, approximately €3,500/month gross to clear €2,350 after IRPF (the effective rate varies but is typically 25–32% on incomes in this range).</p>
 

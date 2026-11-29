@@ -325,6 +325,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -493,7 +494,7 @@
       <h2 class="section-title">IRPF rates for 2026 — what you will actually pay as a Spanish tax resident</h2>
       <p class="section-body">IRPF (Impuesto sobre la Renta de las Personas Físicas) is Spain's personal income tax. It applies to your worldwide income once you are a Spanish tax resident. Rates are progressive — you pay the lower rates on the lower bands first, then higher rates on income above each threshold.</p>
 
-      <table class="irpf-table" style="color: var(--navy);">
+      <div class="table-scroll" role="region" tabindex="0" aria-label="IRPF rates for 2026 — what you will actually pay as a Spanish tax resident (table; scrolls sideways on small screens)"><table class="irpf-table" style="color: var(--navy);">
         <thead>
           <tr>
             <th style="color: var(--text-muted);">Taxable income band</th>
@@ -533,7 +534,7 @@
             <td style="color: var(--text-muted); font-size: 0.83rem;">Top rate introduced in 2023</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
 
       <div class="notice-box" style="margin-top: 2rem;">
         <div class="notice-box-icon">ℹ️</div>

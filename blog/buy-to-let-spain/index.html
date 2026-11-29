@@ -281,6 +281,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -369,8 +370,7 @@
 
         <h2>Why buy-to-let in Spain?</h2>
 
-        <div class="notice-box">
-          <strong>Our recommended partners:</strong> For independent property legal services in Spain — Nota Simple searches, contract review and notary completion — we recommend <a href="https://www.myspanishsolicitor.com" rel="noopener noreferrer">My Spanish Solicitor</a>. For your DNV or immigration application, <a href="https://www.platinumlegalspain.com" rel="noopener noreferrer">Platinum Legal Spain</a> is our trusted firm.
+        <div class="notice-box"><p style="margin:0"><strong>Our recommended partners:</strong> For independent property legal services in Spain — Nota Simple searches, contract review and notary completion — we recommend <a href="https://www.myspanishsolicitor.com" rel="noopener noreferrer">My Spanish Solicitor</a>. For your DNV or immigration application, <a href="https://www.platinumlegalspain.com" rel="noopener noreferrer">Platinum Legal Spain</a> is our trusted firm.</p>
         </div>
 
         <p>Three structural factors underpin the investment case for Spanish rental property:</p>
@@ -390,7 +390,7 @@
 
         <p>Yields vary enormously by location and rental type. Here is a realistic picture:</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Rental yields by location and strategy (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Location / Strategy</th>
@@ -425,7 +425,7 @@
               <td>Seasonal; strong summer; licence required; management intensive</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>These are gross yields — before all costs. Net yields are typically 30–40% lower once you account for property management fees (typically 10–20% of rental income for a managing agent), IBI property tax, community fees, insurance, maintenance, and income tax. Model your net position carefully before any purchase decision.</p>
 
@@ -474,7 +474,7 @@
 
         <p>Non-resident landlords pay tax under the <strong>Impuesto sobre la Renta de No Residentes (IRNR)</strong>:</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Non-resident landlords (IRNR) (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Nationality</th>
@@ -494,7 +494,7 @@
               <td>Gross rental income (no deductions allowed)</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>The treatment of UK passport holders as non-EU after Brexit is particularly significant. A UK landlord who is not a Spanish resident pays 24% on their gross rental income — they cannot deduct mortgage interest, management fees, repairs, IBI, community fees, or any other costs. This is a very different position from an EU national non-resident, who pays 19% on their net income after all expenses.</p>
 

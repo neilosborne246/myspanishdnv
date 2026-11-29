@@ -289,6 +289,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -392,7 +393,7 @@
 
         <p>In concrete terms: if you are buying a property appraised at €400,000, a resident might borrow up to €320,000. A non-resident borrowing at 70% would receive €280,000 — needing to bring €120,000 in cash for the deposit alone, before the buying costs on top.</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Loan-to-value ratios for non-residents (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Borrower type</th>
@@ -412,7 +413,7 @@
               <td>€120,000–€160,000</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>The appraised value the bank uses is determined by an official <strong>tasación</strong> — a property appraisal carried out by a certified valuer approved by the Bank of Spain. The bank will always use the lower of the appraised value or the purchase price to calculate the LTV, so in a market where purchase prices exceed tasación values, your effective LTV falls further.</p>
 
@@ -422,7 +423,7 @@
 
         <p>Following the European Central Bank's rate adjustment cycle in 2023–2024, the Spanish mortgage market in 2026 has stabilised with rates broadly as follows:</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Interest rates for non-residents in 2026 (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Mortgage type</th>
@@ -447,7 +448,7 @@
               <td>Popular compromise option in 2026</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <p>Non-residents typically pay slightly higher rates than equivalent resident borrowers, reflecting the additional credit risk. The spread above Euribor for non-residents is often 0.1–0.3 percentage points higher. Fixed-rate products may be similarly priced but with more conservative maximum terms — Spanish banks sometimes limit non-resident fixed mortgages to 20 years rather than the 30-year term available to residents.</p>
 

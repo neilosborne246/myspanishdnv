@@ -289,6 +289,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -431,7 +432,7 @@
 
         <p>Here is an overview of the main Spanish banks most commonly used by expats and DNV holders:</p>
 
-        <table class="bank-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Top traditional Spanish banks for expats (table; scrolls sideways on small screens)"><table class="bank-table">
           <thead>
             <tr>
               <th>Bank</th>
@@ -472,7 +473,7 @@
               <td>Excellent</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <h3>Santander</h3>
         <p>Santander is a Spanish bank that will be familiar to British expats — it has a significant UK presence. Its Spanish branches are widespread, its app is well-regarded, and its international transfer capabilities are among the best of the traditional banks. The <strong>Cuenta 1|2|3</strong> current account offers cashback on utility bills, which is genuinely useful for expats with Spanish direct debits. Branch staff in tourist and expat areas often speak English.</p>

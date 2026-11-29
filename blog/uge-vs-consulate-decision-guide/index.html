@@ -363,6 +363,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -626,7 +627,7 @@
 
         <p>Here is the plain side-by-side comparison. Both routes lead to the same outcome — the TIE residence card and the right to live and work remotely in Spain — but the journey is meaningfully different.</p>
 
-        <table class="comparison-table" aria-label="UGE vs Consulate comparison">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Key Differences at a Glance (table; scrolls sideways on small screens)"><table class="comparison-table" aria-label="UGE vs Consulate comparison">
           <thead>
             <tr>
               <th>Factor</th>
@@ -680,7 +681,7 @@
               <td colspan="2" style="text-align:center; color: var(--navy); font-weight: 600;">&#x20ac;3,001/month — the same for both routes</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <h2>The Processing Time Reality</h2>
 

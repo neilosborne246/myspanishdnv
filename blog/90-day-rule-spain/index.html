@@ -289,6 +289,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -468,7 +469,7 @@
 
         <p>If you want to spend more than 90 days in any 180-day period in Spain, you need a long-stay visa or a residency permit. The main options for non-EU nationals are:</p>
 
-        <table class="tax-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="How to legally stay in Spain beyond 90 days (table; scrolls sideways on small screens)"><table class="tax-table">
           <thead>
             <tr>
               <th>Visa / permit type</th>
@@ -503,7 +504,7 @@
               <td>Yes</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <h2>The DNV — the permanent solution for remote workers</h2>
 

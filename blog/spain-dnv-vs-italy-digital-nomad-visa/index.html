@@ -303,6 +303,7 @@
     }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
+<style>/* M2 mobile overflow: wide tables scroll inside their own region; page body does not scroll sideways */ .table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0} .table-scroll>table{margin:0} .table-scroll:focus-visible{outline:3px solid #facf39;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -418,7 +419,7 @@
 
         <h2>Side-by-side comparison</h2>
 
-        <table class="compare-table">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Side-by-side comparison (table; scrolls sideways on small screens)"><table class="compare-table">
           <thead>
             <tr>
               <th>Factor</th>
@@ -493,7 +494,7 @@
               <td>Moderate — Milan expensive; Rome/Florence mid-range; southern Italy much cheaper</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
 
         <h2>The tax incentive: Beckham Law vs Italy's impatriati regime</h2>
 

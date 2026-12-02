@@ -1,6 +1,7 @@
 # myspanishdnv.com — tracked in Git and deployed by Hostinger Git into public_html.
-# No .htaccess existed on the server before this file (hosting check, 18 Oct 2026).
 # HTTP -> HTTPS is handled by Hostinger/hCDN, not here.
+# www -> apex rule text owner-approved 18 Oct 2026 (rev 12, ac4174f); shipped alone on 22 Nov 2026 (309765c).
+# The insurance-guide 301 (rule 1) is added by this release; the www -> apex rule (rule 2) is unchanged from live.
 
 RewriteEngine On
 

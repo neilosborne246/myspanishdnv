@@ -556,7 +556,7 @@
 
       <div class="calc-wrap">
         <p class="calc-title">Income eligibility calculator</p>
-        <p class="calc-subtitle"><strong>This calculator still uses the 2026 minimum wage</strong> (thresholds in force until 31 December 2026). For applications assessed from 1 January 2027, use the 2027 table above. Figures are indicative — the authority confirms thresholds when it assesses your application.</p>
+        <p class="calc-subtitle"><strong id="calc-basis">This calculator uses the 2026 minimum wage</strong> <span id="calc-basis-note">(thresholds in force until 31 December 2026; from 1 January 2027 it switches to the 2027 figures in the table above)</span>. Figures are indicative — the authority confirms thresholds when it assesses your application.</p>
 
         <div class="calc-row">
           <div class="calc-field">
@@ -786,15 +786,28 @@
   });
 
   // Income calculator
-  // 2026 SMI €17,094/year (RD 126/2026) on a 12-payment monthly basis — provisional; the basis question is open.
-  const SMI_MONTHLY = 17094 / 12; // €1,424.50
+  // SMI on the annualised basis (owner ruling 23 Nov 2026), 12 monthly equivalents:
+  //   2026: €17,094/year (RD 126/2026)          -> €1,424.50/month
+  //   2027: €18,004/year (RD 1013/2026, BOE-A-2026-24189), from 1 January 2027 (Europe/Madrid) -> €1,500.33…/month
+  // The basis switches by date; no figure is applied retrospectively.
+  const SMI_2027_FROM = Date.parse('2027-01-01T00:00:00+01:00');
+  const SMI_ANNUAL = Date.now() >= SMI_2027_FROM ? 18004 : 17094;
+  const SMI_YEAR = Date.now() >= SMI_2027_FROM ? 2027 : 2026;
+  const SMI_MONTHLY = SMI_ANNUAL / 12;
+  if (SMI_YEAR === 2027) {
+    const bEl = document.getElementById('calc-basis'), nEl = document.getElementById('calc-basis-note');
+    if (bEl) bEl.textContent = 'This calculator uses the 2027 minimum wage';
+    if (nEl) nEl.textContent = '(thresholds in force from 1 January 2027)';
+  }
   // UGE FAQ item 20: 200% for the holder, +75% for the first accompanying family member, +25% for each additional member.
   // Thresholds are exact; only the displayed figures are rounded (formatEur).
 
   function formatEur(n) {
     // whole euros where exact; otherwise show cents so a threshold such as €3,917.375 is never displayed as a figure the user can meet and still fail
     const whole = Math.abs(n - Math.round(n)) < 0.005;
-    return '€' + n.toLocaleString('en-GB', whole ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    // round UP to the cent: a displayed requirement must never be below the exact threshold (e.g. 58,513/12 = 4,876.0833… -> €4,876.09)
+    const shown = whole ? Math.round(n) : Math.ceil(n * 100 - 1e-9) / 100;
+    return '€' + shown.toLocaleString('en-GB', whole ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   }
 
   function calcUpdate() {

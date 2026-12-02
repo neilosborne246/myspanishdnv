@@ -97,13 +97,121 @@
 
   /* ── Banner HTML ─────────────────────────────────────────────── */
 
+  /* Banner text by page language (draft translations, native review pending; 2 Dec 2026).
+     Only the visible text changes: storage key, expiry, events and Consent Mode code are unchanged.
+     English pages (and any language not listed) keep the original English text. The policy pages
+     are in English, so translated banners mark the links with the locale's "opens in English" note. */
+  var BANNER_TEXT = {
+    "es": {
+      "text": "Usamos cookies para entender cómo utilizan los visitantes nuestro sitio y mejorar tu experiencia. Puedes aceptar o rechazar las cookies no esenciales.",
+      "cookies": "Política de cookies",
+      "privacy": "Política de privacidad",
+      "note": "(Se abre en inglés)",
+      "decline": "Rechazar",
+      "accept": "Aceptar cookies",
+      "label": "Consentimiento de cookies"
+    },
+    "fr": {
+      "text": "Nous utilisons des cookies pour comprendre comment les visiteurs utilisent notre site et améliorer votre expérience. Vous pouvez accepter ou refuser les cookies non essentiels.",
+      "cookies": "Politique relative aux cookies",
+      "privacy": "Politique de confidentialité",
+      "note": "(S’ouvre en anglais)",
+      "decline": "Refuser",
+      "accept": "Accepter les cookies",
+      "label": "Consentement aux cookies"
+    },
+    "pt-BR": {
+      "text": "Usamos cookies para entender como os visitantes usam nosso site e melhorar sua experiência. Você pode aceitar ou recusar os cookies não essenciais.",
+      "cookies": "Política de cookies",
+      "privacy": "Política de privacidade",
+      "note": "(Abre em inglês)",
+      "decline": "Recusar",
+      "accept": "Aceitar cookies",
+      "label": "Consentimento de cookies"
+    },
+    "zh-CN": {
+      "text": "我们使用 Cookie 来了解访问者如何使用本网站，并改善您的体验。您可以接受或拒绝非必要 Cookie。",
+      "cookies": "Cookie 政策",
+      "privacy": "隐私政策",
+      "note": "（以英语打开）",
+      "decline": "拒绝",
+      "accept": "接受 Cookie",
+      "label": "Cookie 同意"
+    },
+    "zh-TW": {
+      "text": "我們使用 Cookie 來了解訪客如何使用本網站，並改善您的體驗。您可以接受或拒絕非必要 Cookie。",
+      "cookies": "Cookie 政策",
+      "privacy": "隱私權政策",
+      "note": "（以英語開啟）",
+      "decline": "拒絕",
+      "accept": "接受 Cookie",
+      "label": "Cookie 同意"
+    },
+    "ru": {
+      "text": "Мы используем файлы cookie, чтобы понимать, как посетители пользуются сайтом, и улучшать его работу. Вы можете принять или отклонить необязательные файлы cookie.",
+      "cookies": "Политика использования файлов cookie",
+      "privacy": "Политика конфиденциальности",
+      "note": "(Откроется на английском языке)",
+      "decline": "Отклонить",
+      "accept": "Принять файлы cookie",
+      "label": "Согласие на файлы cookie"
+    },
+    "ar": {
+      "text": "نستخدم ملفات تعريف الارتباط لفهم كيفية استخدام الزوار لموقعنا وتحسين تجربتك. يمكنك قبول ملفات تعريف الارتباط غير الضرورية أو رفضها.",
+      "cookies": "سياسة ملفات تعريف الارتباط",
+      "privacy": "سياسة الخصوصية",
+      "note": "(يفتح باللغة الإنجليزية)",
+      "decline": "رفض",
+      "accept": "قبول ملفات تعريف الارتباط",
+      "label": "الموافقة على ملفات تعريف الارتباط"
+    },
+    "tr": {
+      "text": "Ziyaretçilerin sitemizi nasıl kullandığını anlamak ve deneyiminizi iyileştirmek için çerezler kullanıyoruz. Zorunlu olmayan çerezleri kabul edebilir veya reddedebilirsiniz.",
+      "cookies": "Çerez politikası",
+      "privacy": "Gizlilik politikası",
+      "note": "(İngilizce açılır)",
+      "decline": "Reddet",
+      "accept": "Çerezleri kabul et",
+      "label": "Çerez onayı"
+    },
+    "fa": {
+      "text": "ما از کوکی‌ها استفاده می‌کنیم تا بفهمیم بازدیدکنندگان چگونه از سایت ما استفاده می‌کنند و تجربهٔ شما را بهتر کنیم. می‌توانید کوکی‌های غیرضروری را بپذیرید یا رد کنید.",
+      "cookies": "سیاست کوکی‌ها",
+      "privacy": "سیاست حفظ حریم خصوصی",
+      "note": "(به زبان انگلیسی باز می‌شود)",
+      "decline": "رد کردن",
+      "accept": "پذیرش کوکی‌ها",
+      "label": "رضایت کوکی"
+    }
+  };
+
+  function bannerText() {
+    var lang = (document.documentElement.getAttribute('lang') || '').trim();
+    if (BANNER_TEXT[lang]) return BANNER_TEXT[lang];
+    var base = lang.split('-')[0].toLowerCase();
+    return BANNER_TEXT[base] || null;
+  }
+
+  function esc(t) {
+    return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
   function buildBanner() {
+    var t = bannerText();
     var banner = document.createElement('div');
     banner.id = 'msdnv-cookie-banner';
     banner.setAttribute('role', 'dialog');
-    banner.setAttribute('aria-label', 'Cookie consent');
+    banner.setAttribute('aria-label', t ? t.label : 'Cookie consent');
     banner.setAttribute('aria-live', 'polite');
-    banner.innerHTML =
+    banner.innerHTML = t ?
+      ('<p>' + esc(t.text) + ' ' +
+        '<a href="/legal/cookie-policy/" rel="noopener">' + esc(t.cookies) + '</a> <span class="msdnv-cookie-en">' + esc(t.note) + '</span> &nbsp;·&nbsp; ' +
+        '<a href="/legal/privacy-policy/" rel="noopener">' + esc(t.privacy) + '</a> <span class="msdnv-cookie-en">' + esc(t.note) + '</span>' +
+      '</p>' +
+      '<div class="msdnv-cookie-actions">' +
+        '<button class="msdnv-cookie-btn msdnv-cookie-btn-decline" id="msdnv-cookie-decline">' + esc(t.decline) + '</button>' +
+        '<button class="msdnv-cookie-btn msdnv-cookie-btn-accept" id="msdnv-cookie-accept">' + esc(t.accept) + '</button>' +
+      '</div>') :
       '<p>' +
         'We use cookies to understand how visitors use our site and to improve your experience. ' +
         'You can accept or decline non-essential cookies. ' +
@@ -132,14 +240,25 @@
     requestAnimationFrame(function () {
       requestAnimationFrame(function () {
         banner.classList.add('visible');
+        reserveSpace();
       });
     });
   }
+
+  /* Keep a keyboard-focused element clear of the open banner: reserve its actual height (translated
+     banners can be taller than the 240px page rule). Layout only; consent handling is unchanged. */
+  function reserveSpace() {
+    var banner = document.getElementById('msdnv-cookie-banner');
+    if (!banner || !banner.classList.contains('visible')) return;
+    document.documentElement.style.scrollPaddingBottom = (banner.offsetHeight + 16) + 'px';
+  }
+  window.addEventListener('resize', reserveSpace);
 
   function hideBanner() {
     var banner = document.getElementById('msdnv-cookie-banner');
     if (banner) {
       banner.classList.remove('visible');
+      document.documentElement.style.scrollPaddingBottom = '';
       setTimeout(function () {
         if (banner.parentNode) banner.parentNode.removeChild(banner);
       }, 400);

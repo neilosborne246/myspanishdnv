@@ -1087,6 +1087,8 @@
       .footer-bottom { flex-direction: column; align-items: flex-start; }
       .hero-stats { gap: 2rem; }
     }
+    /* Mobile overflow fixes (24 Oct 2026) */
+    @media (max-width: 640px) { .footer-grid { grid-template-columns: 1fr; } }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
 <style>/* E2 first-paint: hero content visible without waiting for the fadeUp animation */ .hero-label,.hero h1,.hero-sub,.hero-actions,.hero-stats{animation:none!important;opacity:1!important;transform:none!important}</style>

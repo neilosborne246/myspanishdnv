@@ -283,6 +283,8 @@
       .stat-strip { grid-template-columns: 1fr 1fr; }
       .light-card-grid { grid-template-columns: 1fr; }
     }
+    /* Mobile overflow fixes (24 Oct 2026) */
+    @media (max-width: 640px) { .income-table th, .income-table td { padding: 0.75rem 0.45rem; } .income-table th { font-size: 0.7rem; letter-spacing: 0.04em; } .income-table td { font-size: 0.85rem; } }
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
 <style>/* L1 layout 30 Nov 2026 */ @media (min-width:1280px) and (max-width:1365px){.nav-desktop{gap:1rem!important}} @media (max-width:1279px){.nav-desktop{display:none!important}.nav-toggle{display:flex!important}} .mobile-menu-pill.pill-red{padding-left:.5rem!important;padding-right:.5rem!important} html:has(#msdnv-cookie-banner.visible){scroll-padding-bottom:240px}</style>

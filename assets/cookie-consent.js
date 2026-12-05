@@ -240,25 +240,16 @@
     requestAnimationFrame(function () {
       requestAnimationFrame(function () {
         banner.classList.add('visible');
-        reserveSpace();
       });
     });
   }
 
-  /* Keep a keyboard-focused element clear of the open banner: reserve its actual height (translated
-     banners can be taller than the 240px page rule). Layout only; consent handling is unchanged. */
-  function reserveSpace() {
-    var banner = document.getElementById('msdnv-cookie-banner');
-    if (!banner || !banner.classList.contains('visible')) return;
-    document.documentElement.style.scrollPaddingBottom = (banner.offsetHeight + 16) + 'px';
-  }
-  window.addEventListener('resize', reserveSpace);
+  /* Space for the open banner is reserved by the keyboard-focus block at the end of this file. */
 
   function hideBanner() {
     var banner = document.getElementById('msdnv-cookie-banner');
     if (banner) {
       banner.classList.remove('visible');
-      document.documentElement.style.scrollPaddingBottom = '';
       setTimeout(function () {
         if (banner.parentNode) banner.parentNode.removeChild(banner);
       }, 400);
@@ -382,4 +373,171 @@
       gtagSafe('event', 'email_contact_click', { link_url: href, page_path: path });
     }
   }, true);
+})();
+
+
+/* ============================================================
+ * Keyboard focus: keep the focused element visible (WCAG 2.2 SC 2.4.11). Added 5 Dec 2026.
+ * Layout and focus only. Consent storage, events and banner text are unchanged.
+ *  - Bottom: reserve the actual height of whatever fixed bar is open at the bottom (cookie banner,
+ *    including taller translations, or the mobile bottom bar). This uses scroll padding, plus a spacer
+ *    at the end of the page so the last footer links can still scroll clear of the bar.
+ *  - Top: reserve the height of the fixed header (links scroll clear of it). A breadcrumb that sits under the
+ *    header even at the top of the page is moved just below it; following content moves down only as far as
+ *    needed to avoid overlapping it.
+ *  - While the open cookie banner fully covers the mobile bottom bar, the bar's links are inert (as hidden to
+ *    the keyboard as they are to the eye); they return as soon as the banner closes.
+ *  - Closed FAQ answers are inert (no keyboard focus); an answer becomes reachable again when its
+ *    question is opened.
+ * ============================================================ */
+(function () {
+  'use strict';
+  var GAP = 16, spacer = null, queued = false;
+  var root = document.documentElement;
+
+  function shown(el) {
+    if (!el) return false;
+    var cs = getComputedStyle(el);
+    if (cs.display === 'none' || cs.visibility === 'hidden') return false;
+    var r = el.getBoundingClientRect();
+    return r.height > 0 && r.top < innerHeight && r.bottom > 0;
+  }
+  function fixedAncestor(el) {
+    for (; el && el !== document.body; el = el.parentElement) {
+      var p = getComputedStyle(el).position;
+      if (p === 'fixed' || p === 'sticky') return el;
+    }
+    return null;
+  }
+  // Height covered at the top by the fixed header, and at the bottom by fixed bars.
+  function topCover() {
+    var h = 0;
+    document.querySelectorAll('body > nav, body > header').forEach(function (n) {
+      if (getComputedStyle(n).position !== 'fixed' || !shown(n)) return;
+      var r = n.getBoundingClientRect();
+      if (r.top <= 1 && r.width >= innerWidth * 0.9) h = Math.max(h, r.bottom);
+    });
+    return Math.ceil(h);
+  }
+  function bottomCover() {
+    var h = 0;
+    var b = document.getElementById('msdnv-cookie-banner');
+    if (b && b.classList.contains('visible')) h = Math.max(h, b.offsetHeight);
+    document.querySelectorAll('.mobile-bar').forEach(function (m) {
+      if (shown(m) && getComputedStyle(m).position === 'fixed') h = Math.max(h, innerHeight - m.getBoundingClientRect().top);
+    });
+    return Math.ceil(h);
+  }
+  function lastFocusableBottom() {
+    var els = document.querySelectorAll('a[href], button, input, select, textarea, [tabindex]:not([tabindex="-1"])');
+    for (var i = els.length - 1; i >= 0; i--) {
+      var e = els[i];
+      if (fixedAncestor(e) || e.closest('[inert]') || !e.getClientRects().length) continue;
+      return e.getBoundingClientRect().bottom + scrollY;
+    }
+    return 0;
+  }
+
+  function coverBar() {
+    var b = document.getElementById('msdnv-cookie-banner');
+    var open = b && b.classList.contains('visible');
+    document.querySelectorAll('.mobile-bar').forEach(function (m) {
+      var covered = open && shown(m) && (innerHeight - b.offsetHeight) <= m.getBoundingClientRect().top + 1;
+      if (covered) m.setAttribute('inert', ''); else m.removeAttribute('inert');
+    });
+  }
+
+  // Breadcrumbs hidden under the fixed header at scroll position 0: move them just below the header.
+  function placeCrumbs() {
+    var crumbs = document.querySelectorAll('nav.breadcrumb, div.breadcrumb[aria-label]');
+    crumbs.forEach(function (c) { c.style.position = ''; c.style.top = ''; c.style.marginBottom = ''; c.style.zIndex = ''; c.style.justifyContent = ''; });
+    var hdr = topCover();
+    if (!hdr) return;
+    crumbs.forEach(function (c) {
+      if (fixedAncestor(c) || !c.getClientRects().length) return;
+      var r = c.getBoundingClientRect(), docTop = r.top + scrollY;
+      if (docTop >= hdr + 4) return;
+      var shift = Math.ceil(hdr + 8 - docTop);
+      // First visible content after the breadcrumb, to avoid overlapping it.
+      var next = null, w = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT), n;
+      w.currentNode = c;
+      while ((n = w.nextNode())) {
+        if (c.contains(n)) continue;
+        if (n.children.length || !n.textContent.trim() || fixedAncestor(n)) continue;
+        var nr = n.getBoundingClientRect(); if (!nr.height) continue;
+        next = nr.top + scrollY; break;
+      }
+      c.style.position = 'relative';
+      c.style.top = shift + 'px';
+      c.style.zIndex = '2';   // above the following hero section, below the fixed header (z-index 100)
+      // The generic nav rule spreads items apart (space-between); keep the trail compact once it is visible.
+      if (getComputedStyle(c).justifyContent === 'space-between') c.style.justifyContent = 'flex-start';
+      if (next != null) { var over = Math.ceil(docTop + shift + r.height + 12 - next); if (over > 0) c.style.marginBottom = over + 'px'; }
+    });
+  }
+
+  function layout() {
+    queued = false;
+    coverBar();
+    var top = topCover(), bottom = bottomCover();
+    root.style.scrollPaddingTop = top ? (top + GAP) + 'px' : '';
+    root.style.scrollPaddingBottom = bottom ? (bottom + GAP) + 'px' : '';
+    // End-of-page space: enough for the last focusable element to sit above the bottom cover.
+    if (!spacer) {
+      spacer = document.createElement('div');
+      spacer.id = 'msdnv-focus-spacer';
+      spacer.setAttribute('aria-hidden', 'true');
+      spacer.style.cssText = 'height:0;margin:0;padding:0;border:0;pointer-events:none;';
+      document.body.appendChild(spacer);
+    }
+    var current = spacer.offsetHeight;
+    var docH = root.scrollHeight - current;
+    var need = bottom ? Math.max(0, Math.ceil(lastFocusableBottom() + bottom + GAP - docH)) : 0;
+    if (need !== current) {
+      var f = document.querySelector('footer');
+      spacer.style.background = f ? getComputedStyle(f).backgroundColor : '';
+      spacer.style.height = need + 'px';
+    }
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(layout); } }
+
+  // After keyboard focus moves (Tab or Shift+Tab), bring the element clear of fixed bars if needed.
+  function keepClear(e) {
+    var el = e.target;
+    if (!el || el === document.body || !el.getBoundingClientRect || fixedAncestor(el)) return;
+    layout();
+    requestAnimationFrame(function () {
+      if (document.activeElement !== el) return;
+      var r = el.getBoundingClientRect(), top = topCover(), bottom = bottomCover();
+      if (r.top < top || r.bottom > innerHeight - bottom) {
+        try { el.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (x) { el.scrollIntoView(false); }
+      }
+    });
+  }
+
+  // FAQ: answers of closed questions are not keyboard-reachable; opening a question restores them.
+  function syncFaq(item, initial) {
+    var a = item.querySelector('.faq-answer');
+    if (!a) return;
+    var open = item.classList.contains('open');
+    // On load only treat an answer as closed if it is actually collapsed.
+    var closed = !open && (!initial || a.getBoundingClientRect().height < 2);
+    if (closed) a.setAttribute('inert', ''); else a.removeAttribute('inert');
+  }
+
+  function init() {
+    document.querySelectorAll('.faq-item').forEach(function (i) { syncFaq(i, true); });
+    placeCrumbs();
+    layout();
+    new MutationObserver(function (list) {
+      list.forEach(function (m) {
+        if (m.type === 'attributes' && m.target.classList && m.target.classList.contains('faq-item')) syncFaq(m.target, false);
+      });
+      queue();
+    }).observe(document.body, { childList: true, attributes: true, attributeFilter: ['class'], subtree: true });
+    var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(placeCrumbs, 150); queue(); });
+    window.addEventListener('load', queue);
+    document.addEventListener('focusin', keepClear);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

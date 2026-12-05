@@ -2,7 +2,7 @@
 
 **Prepared:** 2026-04-16
 **Primary domain:** myspanishdnv.com (+ .es redirect)
-**Dashboard (whitelabel, external):** https://dashboard.platinumlegalspain.com/dnv and /dnv-renewal
+**Dashboard (whitelabel, external):** https://dashboard.myspanishvisa.com/dnv and /dnv-renewal
 **Objective:** Own the organic SERP for "Spain digital nomad visa" and related clusters; funnel qualified leads into the whitelabel dashboard.
 
 ---
@@ -130,7 +130,7 @@ The shape you want is a **hub-and-spoke**:
 / (Home)  ├─── /application-process/ ─────┼─── CTA buttons everywhere to:
           │                               │    → /pricing/
           ├─── /tax/ ─────────────────────┤    → /services/digital-nomad-visa-application/
-          │                               │    → dashboard.platinumlegalspain.com/dnv
+          │                               │    → dashboard.myspanishvisa.com/dnv
           ├─── /by-country/ ──────────────┤
           │                               │
           └─── /compare/ ─────────────────┘
@@ -240,7 +240,7 @@ Internal links required:
 - /requirements/income-requirements/
 - /application-process/step-by-step-guide/
 - /tax/dnv-tax-rate-beckham-law/
-- dashboard.platinumlegalspain.com/dnv (primary CTA, rel="nofollow sponsored" NOT needed — it's your own dashboard)
+- dashboard.myspanishvisa.com/dnv (primary CTA, rel="nofollow sponsored" NOT needed — it's your own dashboard)
 
 External authoritative links (1–2):
 - exteriores.gob.es (official Spain govt)

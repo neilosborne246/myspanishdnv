@@ -65,151 +65,208 @@
 
   <!-- JSON-LD STRUCTURED DATA -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://myspanishdnv.com/#organization",
-        "name": "My Spanish DNV",
-        "url": "https://myspanishdnv.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://myspanishdnv.com/assets/logo-square-dark.png",
-          "width": 500,
-          "height": 500
-        },
-        "parentOrganization": {
-          "@type": "LegalService",
-          "name": "Platinum Legal Spain",
-          "url": "https://platinumlegalspain.com"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://myspanishdnv.com/#organization",
+      "name": "My Spanish DNV",
+      "url": "https://myspanishdnv.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://myspanishdnv.com/assets/logo-square-dark.png",
+        "width": 500,
+        "height": 500
       },
-      {
-        "@type": "WebPage",
-        "@id": "https://myspanishdnv.com/pricing/#webpage",
-        "url": "https://myspanishdnv.com/pricing/",
-        "name": "Spain Digital Nomad Visa Cost 2027 — Transparent Staged Fees",
-        "description": "Full pricing breakdown for the Spain Digital Nomad Visa service — new applications and renewals. Staged payment structure, what's included, and family pricing.",
-        "isPartOf": { "@id": "https://myspanishdnv.com/#website" },
-        "inLanguage": "en",
-        "breadcrumb": { "@id": "https://myspanishdnv.com/pricing/#breadcrumb" }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://myspanishdnv.com/pricing/#breadcrumb",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://myspanishdnv.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Pricing", "item": "https://myspanishdnv.com/pricing/" }
-        ]
-      },
-      {
-        "@type": "Service",
-        "@id": "https://myspanishdnv.com/pricing/#service-new",
-        "serviceType": "Spain Digital Nomad Visa — New Application",
-        "name": "Spain DNV New Application Service",
-        "provider": { "@id": "https://myspanishdnv.com/#organization" },
-        "areaServed": { "@type": "Country", "name": "Spain" },
-        "description": "Full preparation and submission of the Spain Digital Nomad Visa for a new applicant. Covers UGE or consulate route. Official translations by a Spanish government-approved translator included, up to €150 per person. Managed through a 24/7 client dashboard.",
-        "offers": {
-          "@type": "Offer",
-          "name": "DNV New Application — 1 Adult",
-          "price": "1899",
-          "priceCurrency": "EUR",
-          "priceSpecification": [
-            { "@type": "UnitPriceSpecification", "name": "Stage 1 — To get started", "price": "500", "priceCurrency": "EUR" },
-            { "@type": "UnitPriceSpecification", "name": "Stage 2 — Before submission", "price": "500", "priceCurrency": "EUR" },
-            { "@type": "UnitPriceSpecification", "name": "Stage 3 — On approval", "price": "899", "priceCurrency": "EUR" }
-          ],
-          "availability": "https://schema.org/InStock",
-          "url": "https://dashboard.platinumlegalspain.com/dnv"
-        }
-      },
-      {
-        "@type": "Service",
-        "@id": "https://myspanishdnv.com/pricing/#service-renewal",
-        "serviceType": "Spain Digital Nomad Visa — Renewal",
-        "name": "Spain DNV Renewal Service",
-        "provider": { "@id": "https://myspanishdnv.com/#organization" },
-        "areaServed": { "@type": "Country", "name": "Spain" },
-        "description": "Full preparation and submission of a Spain DNV renewal. Online submission and current-criteria compliance check. Translations are not included.",
-        "offers": {
-          "@type": "Offer",
-          "name": "DNV Renewal — 1 Adult",
-          "price": "999",
-          "priceCurrency": "EUR",
-          "priceSpecification": [
-            { "@type": "UnitPriceSpecification", "name": "Stage 1 — To get started", "price": "400", "priceCurrency": "EUR" },
-            { "@type": "UnitPriceSpecification", "name": "Stage 2 — On renewal approval", "price": "599", "priceCurrency": "EUR" }
-          ],
-          "availability": "https://schema.org/InStock",
-          "url": "https://dashboard.platinumlegalspain.com/dnv-renewal"
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How much does the Spain Digital Nomad Visa cost in 2027?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Our service fee for a new Spain Digital Nomad Visa application is €1,899 for one adult, paid in three stages: €500 to start your application, €500 before submission, and €899 on approval. Official translations are included for new applications, up to €150 per person. Renewals are €999 total, paid in two stages (€400 + €599); translations are not included in the renewal fee."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I pay the full amount upfront?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Fees are split into stages that mirror the progress of your application. You pay €500 to open your case, €500 when your documents are ready to submit, and the final €899 only once your visa is approved. This way, the largest payment only falls due when you know you've succeeded."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are there additional government fees on top?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "For UGE applications (in Spain or entering on a tourist visa), the tasa is included in our service fee. For consulate applications filed from your home country, the tasa is payable directly to the Spanish authorities at submission — we confirm the exact amount during document preparation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is health insurance included in the price?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Health insurance premiums are separate from our service fee. Every applicant must show either public cover through Spanish Social Security or equivalent private health insurance with no co-payments or waiting periods; we confirm in your case review which applies to you. When private health insurance is needed, our insurance partner Spanish Health Insurance can quote a Sanitas policy for you or your family."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is there a discount for families?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Family discount pricing is available when you include a spouse or dependent children in the same application. Contact us for a personalised family quote before starting your application."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens if my application is refused?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Because fees are paid in stages tied to progress, you never pay the full amount unless your visa is approved. If your application is refused after submission, the final-stage payment (€899) does not fall due. We carry out a thorough eligibility check at the start specifically to minimise the risk of refusal."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the price include the Beckham Law tax registration?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Beckham Law eligibility review and registration is a separate tax service, handled post-approval by our specialist tax team. It is not bundled into the DNV application fee."
-            }
-          }
-        ]
+      "parentOrganization": {
+        "@type": "LegalService",
+        "name": "Platinum Legal Spain",
+        "url": "https://platinumlegalspain.com"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://myspanishdnv.com/pricing/#webpage",
+      "url": "https://myspanishdnv.com/pricing/",
+      "name": "Spain Digital Nomad Visa Cost 2027 — Transparent Staged Fees",
+      "description": "Full pricing breakdown for the Spain Digital Nomad Visa service — new applications and renewals. Staged payment structure, what's included, and family pricing.",
+      "isPartOf": {
+        "@id": "https://myspanishdnv.com/#website"
+      },
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://myspanishdnv.com/pricing/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://myspanishdnv.com/pricing/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://myspanishdnv.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pricing",
+          "item": "https://myspanishdnv.com/pricing/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://myspanishdnv.com/pricing/#service-new",
+      "serviceType": "Spain Digital Nomad Visa — New Application",
+      "name": "Spain DNV New Application Service",
+      "provider": {
+        "@id": "https://myspanishdnv.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Spain"
+      },
+      "description": "Full preparation and submission of the Spain Digital Nomad Visa for a new applicant. Covers UGE or consulate route. Official translations by a Spanish government-approved translator included, up to €150 per person. Managed through a 24/7 client dashboard.",
+      "offers": {
+        "@type": "Offer",
+        "name": "DNV New Application — 1 Adult",
+        "price": "1899",
+        "priceCurrency": "EUR",
+        "priceSpecification": [
+          {
+            "@type": "UnitPriceSpecification",
+            "name": "Stage 1 — To get started",
+            "price": "500",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "UnitPriceSpecification",
+            "name": "Stage 2 — Before submission",
+            "price": "500",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "UnitPriceSpecification",
+            "name": "Stage 3 — On approval",
+            "price": "899",
+            "priceCurrency": "EUR"
+          }
+        ],
+        "availability": "https://schema.org/InStock",
+        "url": "https://dashboard.platinumlegalspain.com/dnv"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://myspanishdnv.com/pricing/#service-renewal",
+      "serviceType": "Spain Digital Nomad Visa — Renewal",
+      "name": "Spain DNV Renewal Service",
+      "provider": {
+        "@id": "https://myspanishdnv.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Spain"
+      },
+      "description": "Full preparation and submission of a Spain DNV renewal. Online submission and current-criteria compliance check. Translations are not included.",
+      "offers": {
+        "@type": "Offer",
+        "name": "DNV Renewal — 1 Adult",
+        "price": "999",
+        "priceCurrency": "EUR",
+        "priceSpecification": [
+          {
+            "@type": "UnitPriceSpecification",
+            "name": "Stage 1 — To get started",
+            "price": "400",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "UnitPriceSpecification",
+            "name": "Stage 2 — On renewal approval",
+            "price": "599",
+            "priceCurrency": "EUR"
+          }
+        ],
+        "availability": "https://schema.org/InStock",
+        "url": "https://dashboard.platinumlegalspain.com/dnv-renewal"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does the Spain Digital Nomad Visa cost in total?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our service fee for a new application is €1,899 for one adult, paid in three stages: €500 to open your case, €500 when your documents are ready for submission, and €899 on approval. This includes official translations up to €150 per person, and your full application management. DNV renewals are €999 total, paid in two stages (€400 + €599); translations are not included in the renewal fee. Family discount pricing is available on request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I pay the full amount upfront?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — that's the point of our staged pricing. You pay €500 to start your application, a second €500 when your full document pack is prepared and ready to file, and the final €899 only once your visa is approved. The largest payment only falls due when you know the outcome. If your application is refused after submission, that final stage does not fall due."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there any costs on top of the service fee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For UGE applications (in Spain or entering on a tourist visa), the government tasa is included in our fee — so there are very few extras. For consulate applications, the government tasa is payable separately to the Spanish authorities at submission. Both routes may also involve: apostille and criminal record fees in your home country; and, where public cover through Social Security is not in place, a private health insurance policy. We confirm all of these clearly before you pay anything. There are no hidden charges in our service fee itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is health insurance included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — health insurance premiums are separate from our service fee. Every applicant must show either public cover through Spanish Social Security or equivalent private health insurance with no co-payments or waiting periods. Which applies depends on how your Social Security is arranged, and we confirm it in your case review. When private health insurance is needed, our insurance partner Spanish Health Insurance can quote a Sanitas policy for you or your family — you do not need to use our visa service to get a quote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Beckham Law registration included in the price?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — Beckham Law is a separate tax service. Once your DNV is approved, you may choose to opt into Spain's special non-resident tax regime (Beckham Law) and pay a flat 24% on Spanish-source employment income for up to 6 years. This registration is handled post-approval by our specialist tax team at Platinum Legal Spain and is priced separately. Read our Beckham Law guide →"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer a family discount?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. When you include a spouse or dependent children in the same application, a family discount applies to the additional applicants. Please contact us before starting so we can provide a personalised family quote. Note that adding family members increases the minimum monthly income you need to demonstrate to the Spanish authorities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the minimum income needed in 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a single applicant, the minimum monthly income requirement is €3,001 per month — equivalent to 200% of the 2027 Spanish SMI (Salario Mínimo Interprofesional). For the first accompanying family member (often a spouse or registered partner), an additional 75% of the SMI is required. Each additional family member adds a further 25% of the SMI. We confirm your specific thresholds during the free eligibility check. See our income requirements guide for the full breakdown."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get a refund if I change my mind?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our refund policy is outlined in full in our Refund Policy. Because our costs begin immediately when you open a case (lawyer time, eligibility review, document preparation), the initial stage fee is non-refundable once work has commenced. Later stage fees are only triggered when the relevant work is complete — so you never pay for work that hasn't happened yet."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -1333,5 +1390,7 @@
   </div>
 
   <script src="/assets/cookie-consent.js?v=20261204" defer></script>
+<style>/* E2 F2/F3 mobile menu a11y */ #mobileMenu.open{ z-index: 10001; } #mobileMenuClose{ min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; }</style>
+<script>/* E2 F2/F3 */(function(){var t=document.querySelector(".nav-toggle"),m=document.getElementById("mobileMenu"),c=document.getElementById("mobileMenuClose");if(!t||!m)return;t.setAttribute("aria-controls","mobileMenu");var o=m.classList.contains("open");t.setAttribute("aria-expanded",o?"true":"false");new MutationObserver(function(){var n=m.classList.contains("open");t.setAttribute("aria-expanded",n?"true":"false");if(n&&!o&&c)c.focus();o=n;}).observe(m,{attributes:true,attributeFilter:["class"]});if(c)c.addEventListener("click",function(){t.focus();});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("open")){if(c)c.click();else t.click();t.focus();}});})();</script>
 </body>
 </html>

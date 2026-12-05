@@ -53,60 +53,89 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://myspanishdnv.com/requirements/remote-employee/#webpage",
-        "url": "https://myspanishdnv.com/requirements/remote-employee/",
-        "name": "Remote Employee Guide — Spain's Digital Nomad Visa",
-        "isPartOf": { "@id": "https://myspanishdnv.com/#website" },
-        "description": "A complete guide for remote employees applying for Spain's Digital Nomad Visa — covering employment contract requirements, private health insurance, Social Security obligations, Beckham Law eligibility, and tax filing as a Spanish resident.",
-        "inLanguage": "en",
-        "breadcrumb": { "@id": "https://myspanishdnv.com/requirements/remote-employee/#breadcrumb" }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://myspanishdnv.com/requirements/remote-employee/#webpage",
+      "url": "https://myspanishdnv.com/requirements/remote-employee/",
+      "name": "Remote Employee Guide — Spain's Digital Nomad Visa",
+      "isPartOf": {
+        "@id": "https://myspanishdnv.com/#website"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://myspanishdnv.com/requirements/remote-employee/#breadcrumb",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://myspanishdnv.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Remote Employee Guide", "item": "https://myspanishdnv.com/remote-employee/" }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Do remote employees on the Spain DNV need private health insurance?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Not necessarily. Your employer must register you with Spanish Social Security, unless an international Social Security agreement between Spain and the country where you are currently insured applies and that country's Social Security authority issues the agreement document together with a certificate expressly confirming your cover in Spain. Public cover through a Spanish registration can meet the healthcare requirement; where it is not in place when you apply, you need equivalent private health insurance from an insurer authorised to operate in Spain, with no co-payments and no waiting periods. Applications without evidence of healthcare cover will not be accepted." }
-          },
-          {
-            "@type": "Question",
-            "name": "Can remote employees on the Spain DNV use the Beckham Law?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes — employed remote workers are the primary candidates for the Beckham Law (Régimen Especial de Trabajadores Desplazados). If you are employed under a contract with a non-Spanish employer and were not tax-resident in Spain in the five years before your arrival, you are generally eligible for a 24% flat rate on Spanish-source employment income up to €600,000 for up to 6 years. You must apply within 6 months of registering with Spanish Social Security. Note: the Beckham Law is a separate service and is not included in our DNV package." }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens with Social Security for remote employees in Spain?",
-            "acceptedAnswer": { "@type": "Answer", "text": "When an employed person becomes tax-resident in Spain, their employer must register with Spanish Social Security (Seguridad Social) and contribute on the employee's behalf. If your employer is unwilling or unable to register in Spain directly, a PEO (Professional Employer Organisation) or EOR (Employer of Record) arrangement may be used — the PEO becomes the legal employer of record in Spain. This is worth discussing with your employer before applying for the DNV." }
-          },
-          {
-            "@type": "Question",
-            "name": "What does the employment contract need to show for the Spain DNV?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Your employment contract must demonstrate that you work for an employer based outside Spain (or, if a contractor, that no more than 20% of your income comes from Spanish clients). It should clearly show your employer's name and registered address outside Spain, your role, your salary at or above €3,001 per month, and explicit permission to work remotely. An accompanying employer letter confirming the remote work arrangement is also required." }
-          },
-          {
-            "@type": "Question",
-            "name": "Is the NIE assigned automatically with the Spain DNV?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Your NIE (Número de Identificación de Extranjero) is assigned automatically when your Digital Nomad Visa is approved — you do not need to make a separate application for it. Once you have your NIE, your employer (or PEO) can use it to complete your Social Security registration in Spain. You book your TIE appointment separately at your local police station once your residence authorisation is granted." }
-          }
-        ]
+      "description": "A complete guide for remote employees applying for Spain's Digital Nomad Visa — covering employment contract requirements, private health insurance, Social Security obligations, Beckham Law eligibility, and tax filing as a Spanish resident.",
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://myspanishdnv.com/requirements/remote-employee/#breadcrumb"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://myspanishdnv.com/requirements/remote-employee/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://myspanishdnv.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Remote Employee Guide",
+          "item": "https://myspanishdnv.com/remote-employee/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do remote employees on the Spain DNV need private health insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. Your employer must register you with Spanish Social Security, unless an international Social Security agreement between Spain and the country where you are currently insured applies and that country's Social Security authority issues the agreement document together with a certificate expressly confirming your cover in Spain. Public cover through a Spanish registration can meet the healthcare requirement; where it is not in place when you apply, you need equivalent private health insurance from an insurer authorised to operate in Spain, with no co-payments and no waiting periods. Applications without evidence of healthcare cover will not be accepted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the Beckham Law as a remote employee on the Spain DNV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — employed remote workers are the primary candidates for the Beckham Law. If you are employed under a contract with a non-Spanish employer and were not tax-resident in Spain in the five years before your arrival, you are generally eligible for a 24% flat rate on Spanish-source employment income up to €600,000 for up to 6 years. You must apply within 6 months of registering with Spanish Social Security. The Beckham Law is not included in our DNV package — it is a separate service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my employer won't register in Spain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If your employer is unwilling or unable to register as an employer in Spain, a PEO (Professional Employer Organisation) or EOR (Employer of Record) arrangement may be the solution. The PEO becomes the legal employer of record in Spain — handling Spanish Social Security contributions and payroll compliance — while you continue your work relationship with your actual employer in practice. This adds monthly cost but resolves the legal compliance requirement. Raise this with your employer before you begin your DNV application."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does my employment contract need to show for the DNV application?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your employment contract must show: your employer's full legal name and registered address outside Spain; your role; your salary at or above €3,001 per month; and explicit permission or confirmation to work remotely. An employer letter confirming the remote arrangement and salary is strongly recommended as a supporting document. If the contract is not in Spanish, it must be officially translated by a sworn translator (traductor jurado)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my NIE assigned automatically, or do I need to apply for it separately?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your NIE (Número de Identificación de Extranjero) is assigned automatically when your Digital Nomad Visa is approved — you do not need a separate NIE application. Your employer will need your NIE to register you with Spanish Social Security. The TIE (your physical residence card) is separate: you book that appointment yourself at your local police station once your residence authorisation is granted."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -740,5 +769,7 @@
   });
 </script>
   <script src="/assets/cookie-consent.js?v=20261204" defer></script>
+<style>/* E2 F2/F3 mobile menu a11y */ #mobileMenu.open{ z-index: 10001; } #mobileMenuClose{ min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; }</style>
+<script>/* E2 F2/F3 */(function(){var t=document.querySelector(".nav-toggle"),m=document.getElementById("mobileMenu"),c=document.getElementById("mobileMenuClose");if(!t||!m)return;t.setAttribute("aria-controls","mobileMenu");var o=m.classList.contains("open");t.setAttribute("aria-expanded",o?"true":"false");new MutationObserver(function(){var n=m.classList.contains("open");t.setAttribute("aria-expanded",n?"true":"false");if(n&&!o&&c)c.focus();o=n;}).observe(m,{attributes:true,attributeFilter:["class"]});if(c)c.addEventListener("click",function(){t.focus();});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("open")){if(c)c.click();else t.click();t.focus();}});})();</script>
 </body>
 </html>

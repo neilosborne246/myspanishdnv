@@ -58,125 +58,146 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://myspanishdnv.com/#organization",
-        "name": "My Spanish DNV",
-        "url": "https://myspanishdnv.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://myspanishdnv.com/assets/logo-square-dark.png",
-          "width": 500,
-          "height": 500
-        },
-        "parentOrganization": {
-          "@type": "LegalService",
-          "name": "Platinum Legal Spain",
-          "url": "https://platinumlegalspain.com"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://myspanishdnv.com/#organization",
+      "name": "My Spanish DNV",
+      "url": "https://myspanishdnv.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://myspanishdnv.com/assets/logo-square-dark.png",
+        "width": 500,
+        "height": 500
       },
-      {
-        "@type": "WebSite",
-        "@id": "https://myspanishdnv.com/#website",
-        "url": "https://myspanishdnv.com/",
-        "name": "My Spanish DNV",
-        "publisher": { "@id": "https://myspanishdnv.com/#organization" },
-        "inLanguage": "en"
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://myspanishdnv.com/rejection/common-reasons-for-rejection/#webpage",
-        "url": "https://myspanishdnv.com/rejection/common-reasons-for-rejection/",
-        "name": "Spain Digital Nomad Visa Rejection Reasons — Complete 2027 Guide | My Spanish DNV",
-        "isPartOf": { "@id": "https://myspanishdnv.com/#website" },
-        "description": "Every common reason a Spain Digital Nomad Visa gets rejected — income, health insurance, documents, criminal record — with expert fixes for each.",
-        "inLanguage": "en",
-        "breadcrumb": { "@id": "https://myspanishdnv.com/rejection/common-reasons-for-rejection/#breadcrumb" }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://myspanishdnv.com/rejection/common-reasons-for-rejection/#breadcrumb",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://myspanishdnv.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Rejection", "item": "https://myspanishdnv.com/rejection/" },
-          { "@type": "ListItem", "position": 3, "name": "Common Reasons for Rejection", "item": "https://myspanishdnv.com/rejection/common-reasons-for-rejection/" }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is the most common reason a Spain Digital Nomad Visa is rejected?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Income is the number one rejection cause. Either the applicant earns less than €3,001/month (the 2027 threshold, set at 200% of the Spanish minimum wage), or the income evidence — bank statements, contracts, invoices — is insufficient to prove consistent earnings at that level. The UGE officer must be able to calculate your monthly average from the documents provided; any ambiguity counts against you."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I appeal a Spain Digital Nomad Visa rejection?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. You have two options: challenging the decision, or a fresh application. For a residence authorisation refused by the UGE in Spain, a recurso de alzada (administrative appeal) must be filed within one month of notification (Ley 14/2013, article 76.1; Ley 39/2015, article 122); if it is dismissed by an express decision, a recurso contencioso-administrativo (court challenge) can be filed within two months (Ley 29/1998, article 46.1). A visa refused by a Spanish consulate states its own route and deadline (Real Decreto 1155/2024, article 28.7). In most cases involving document errors or borderline income, a fresh application with corrected documents is faster and more cost-effective than an appeal. A Spanish immigration lawyer can assess which route is right for your situation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What health insurance policy do I need for the Spain DNV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Spain's DNV requires healthcare cover: public cover through Spanish Social Security, or equivalent private health insurance from an insurer authorised to operate in Spain, with no co-payments or waiting periods. Each family member included in the application also needs qualifying healthcare cover (public cover, including documented entitlement as a beneficiary where that applies, or private health insurance). Self-employed applicants must register with RETA; public cover through that registration can meet the healthcare requirement, and if it will not be in place when you apply, a private policy without co-payments or waiting periods is needed. Travel insurance policies are not accepted."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How recent must my criminal record certificate be for the Spain DNV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Your criminal record certificate must be issued within 3 months of the date you submit your application. It must be apostilled and, if not in Spanish, accompanied by a sworn translation (traducción jurada) by a Spanish-accredited traductor jurado. You need certificates from every country in which you have resided for 5 or more years during the past 5 years. Expired certificates — even by a single day — are a common and easily avoided rejection cause."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the 20% Spanish income rule apply to the Digital Nomad Visa?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. A key legal requirement of the Spain Digital Nomad Visa is that no more than 20% of your total annual income may come from Spanish clients or Spanish companies. If you exceed this threshold, the UGE may classify your work as Spain-domestic rather than internationally remote, and reject the application on those grounds. You must be prepared to demonstrate that at least 80% of your income originates from outside Spain."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the income threshold for the Spain DNV in 2027?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The minimum income requirement for the Spain Digital Nomad Visa from 1 January 2027 is €3,001 per month for a single applicant. This figure is set at 200% of Spain's Salario Mínimo Interprofesional (SMI) and is updated annually. Family members added to the application require additional income: 75% of the SMI for the first family member (usually a spouse or partner) and 25% for each further family member."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I reapply after a Spain DNV rejection?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — a DNV rejection does not bar you from applying again. If the rejection was due to correctable document issues (expired certificates, missing apostilles, insufficient income evidence), a fresh application with the right documents is usually the fastest path to approval. If you believe the rejection was legally unjustified, challenging the decision is the correct route: within one month of notification for a recurso de alzada against a UGE refusal in Spain, or as stated in a consular visa refusal. Either way, we recommend getting a professional assessment before acting."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why would an employer letter cause a Spain DNV rejection?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Employer letters are rejected for several reasons: they may be signed by a signatory who lacks authority to bind the company; they may fail to explicitly confirm that the employment contract permits remote work from Spain; or they may not state the duration of the relationship and the current salary in clear terms. The letter must also be on official company letterhead. Some consulates additionally require the letter to be apostilled, though the UGE generally does not."
-            }
-          }
-        ]
+      "parentOrganization": {
+        "@type": "LegalService",
+        "name": "Platinum Legal Spain",
+        "url": "https://platinumlegalspain.com"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://myspanishdnv.com/#website",
+      "url": "https://myspanishdnv.com/",
+      "name": "My Spanish DNV",
+      "publisher": {
+        "@id": "https://myspanishdnv.com/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://myspanishdnv.com/rejection/common-reasons-for-rejection/#webpage",
+      "url": "https://myspanishdnv.com/rejection/common-reasons-for-rejection/",
+      "name": "Spain Digital Nomad Visa Rejection Reasons — Complete 2027 Guide | My Spanish DNV",
+      "isPartOf": {
+        "@id": "https://myspanishdnv.com/#website"
+      },
+      "description": "Every common reason a Spain Digital Nomad Visa gets rejected — income, health insurance, documents, criminal record — with expert fixes for each.",
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://myspanishdnv.com/rejection/common-reasons-for-rejection/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://myspanishdnv.com/rejection/common-reasons-for-rejection/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://myspanishdnv.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rejection",
+          "item": "https://myspanishdnv.com/rejection/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Common Reasons for Rejection",
+          "item": "https://myspanishdnv.com/rejection/common-reasons-for-rejection/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the most common reason a Spain Digital Nomad Visa is rejected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Income is the number one rejection cause. Either the applicant earns less than €3,001/month, or the income evidence is insufficient to prove consistent earnings at that level. The UGE officer must be able to calculate your monthly average from the documents you provide — any ambiguity counts against you. Bank statements that are incomplete, inconsistent, or cover too short a period are the most common failure point."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I appeal a Spain Digital Nomad Visa rejection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Against a residence authorisation refused by the UGE in Spain, you can file a recurso de alzada (administrative appeal) within one month of notification. If it is dismissed by an express decision, a recurso contencioso-administrativo (court challenge) may be filed within two months of that notification. A consular visa refusal states its own route and deadline. In many cases, however, a fresh application with corrected documents is faster and less expensive than an appeal — particularly when the rejection was due to a document deficiency rather than a legal dispute."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What health insurance policy qualifies for the Spain DNV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spain's DNV requires healthcare cover: public cover through Spanish Social Security, or equivalent private health insurance from an insurer authorised to operate in Spain, with no co-payments or waiting periods. Each family member included in the application also needs qualifying healthcare cover (public cover, including documented entitlement as a beneficiary where that applies, or private health insurance). Self-employed applicants must register with RETA; public cover through that registration can meet the healthcare requirement, and if it will not be in place when you apply, a private policy without co-payments or waiting periods is needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How recent must my criminal record certificate be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your criminal record certificate must be issued within 3 months of your application submission date. It must be apostilled under the Hague Convention and, if not in Spanish, accompanied by a sworn translation by a MAEC-recognised traductor jurado. You must have no criminal record in Spain or in the countries where you lived during the five years before applying. In practice the UGE asks for certificates from the country or countries where you lived during the two years before applying, plus a sworn declaration covering the countries where you lived in the last five years."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the 20% Spanish income rule apply to me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how you work. If you are employed, the 20% allowance does not apply: you may work only for companies based outside Spain. If you are self-employed, work for Spanish companies or clients may be no more than 20% of your total professional activity (Ley 14/2013, article 74 bis). If your Spanish work is above that share, discuss it with your case manager before you apply."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I reapply after being rejected for the Spain DNV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — a DNV rejection does not bar you from reapplying. There is no mandatory waiting period. However, reapplying without addressing the reason for rejection will produce the same result. Identify the specific cause, correct it, and then submit a fresh application. If you are unsure what caused the rejection, our lawyers can assess your rejection notice and advise on the correct next step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What figures do I need to earn to bring dependants on the Spain DNV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For the first accompanying family member (often a spouse or partner) you need an additional 75% of the Spanish SMI — approximately €1,125/month from 1 January 2027 — and 25% (approximately €375/month) for each additional family member. These figures are added on top of the base €3,001/month requirement. A family of two adults would therefore need to demonstrate approximately €4,126/month (about €4,125.92 to the nearest cent on the 2027 annualised basis)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why would an employer letter cause a DNV rejection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Employer letters are rejected when they are signed by someone without the authority to bind the company, when they use vague language rather than explicitly confirming remote work from Spain, when they omit required details such as salary and employment duration, or when they are not on official company letterhead. The letter must be clear, specific, and authoritative — not a general character reference or letter of support."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -472,7 +493,7 @@
       </div>
       <div class="stat-item">
         <div class="stat-num">20%</div>
-        <div class="stat-label">Maximum income from Spanish sources allowed</div>
+        <div class="stat-label">Maximum share of self-employed work for Spanish companies</div>
       </div>
       <div class="stat-item">
         <div class="stat-num">1 month</div>
@@ -575,7 +596,7 @@
 
       <p class="reason-body">Beyond the date, two further requirements trip up many applicants. First, the certificate must be apostilled under the 1961 Hague Convention. An apostille verifies the signature and seal of the issuing authority — without it, Spain cannot officially recognise the document. Second, if the certificate is not in Spanish, it must be accompanied by a <em>traducción jurada</em>: a sworn translation completed by a translator officially recognised by the Spanish Ministry of Foreign Affairs (MAEC). A regular bilingual translation from an agency is not sufficient.</p>
 
-      <p class="reason-body">Finally, you need certificates from every country in which you have resided for <strong>5 or more years during your lifetime</strong> — not just your current country of residence. Many applicants overlook countries where they studied or worked early in their career. If a country does not have a standard criminal record certificate equivalent, a declaration from the relevant authority explaining this, apostilled, is usually acceptable — but this requires research and preparation in advance.</p>
+      <p class="reason-body">Finally, you must have no criminal record in Spain or in the countries where you lived during the five years before applying. In practice the UGE asks for certificates from the country or countries where you lived during the <strong>two years</strong> before applying, plus a sworn declaration covering the countries where you lived in the last five years. Applicants who moved recently often overlook their previous country of residence. If a country does not have a standard criminal record certificate equivalent, a declaration from the relevant authority explaining this, apostilled, is usually acceptable — but this requires research and preparation in advance.</p>
 
       <div class="fix-box">
         <div class="fix-box-label">How to fix this</div>
@@ -635,7 +656,7 @@
         <span class="tag tag-yellow">Must be resolved before applying</span>
       </div>
 
-      <p class="reason-body">The Digital Nomad Visa is specifically designed for people who work for companies or clients <em>outside</em> Spain. To qualify, no more than <strong>20%</strong> of your total annual income may originate from Spanish companies or clients. If you exceed this threshold, the UGE will classify your activities as domestic Spanish work rather than internationally remote work — and the application will be refused.</p>
+      <p class="reason-body">The Digital Nomad Visa is specifically designed for people who work for companies or clients <em>outside</em> Spain. To qualify, employees must work for companies based outside Spain, and self-employed applicants may do no more than 20% of their total professional activity for Spanish companies or clients. If you exceed this threshold, the UGE will classify your activities as domestic Spanish work rather than internationally remote work — and the application will be refused.</p>
 
       <p class="reason-body">This catches several categories of applicant. Freelancers or consultants who have gradually built up Spanish client relationships over time may not realise how close they are to the limit. Employed applicants whose employer operates in Spain — even if the parent company is based abroad — should check carefully which legal entity they are actually employed by and where its tax residence lies. If your contract is with a Spanish subsidiary, that income counts as Spanish-source.</p>
 
@@ -816,7 +837,7 @@
           <span class="faq-icon" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer">
-          Your criminal record certificate must be issued within 3 months of your application submission date. It must be apostilled under the Hague Convention and, if not in Spanish, accompanied by a sworn translation by a MAEC-recognised traductor jurado. You need certificates from every country where you have resided for 5 or more years during your lifetime — not just your current country.
+          Your criminal record certificate must be issued within 3 months of your application submission date. It must be apostilled under the Hague Convention and, if not in Spanish, accompanied by a sworn translation by a MAEC-recognised traductor jurado. You must have no criminal record in Spain or in the countries where you lived during the five years before applying. In practice the UGE asks for certificates from the country or countries where you lived during the two years before applying, plus a sworn declaration covering the countries where you lived in the last five years.
         </div>
       </div>
 
@@ -826,7 +847,7 @@
           <span class="faq-icon" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer">
-          Yes, if you are applying for the DNV. No more than 20% of your total annual income may come from Spanish companies or clients. If you exceed this threshold, the UGE will refuse the application on the basis that your work is Spain-domestic rather than internationally remote. The rule is assessed over the prior 12 months. If you currently exceed 20%, you should not apply until you have reduced that percentage.
+          It depends on how you work. If you are employed, the 20% allowance does not apply: you may work only for companies based outside Spain. If you are self-employed, work for Spanish companies or clients may be no more than 20% of your total professional activity (Ley 14/2013, article 74 bis). If your Spanish work is above that share, discuss it with your case manager before you apply.
         </div>
       </div>
 
@@ -958,5 +979,7 @@
 </script>
 
   <script src="/assets/cookie-consent.js?v=20261204" defer></script>
+<style>/* E2 F2/F3 mobile menu a11y */ #mobileMenu.open{ z-index: 10001; } #mobileMenuClose{ min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; }</style>
+<script>/* E2 F2/F3 */(function(){var t=document.querySelector(".nav-toggle"),m=document.getElementById("mobileMenu"),c=document.getElementById("mobileMenuClose");if(!t||!m)return;t.setAttribute("aria-controls","mobileMenu");var o=m.classList.contains("open");t.setAttribute("aria-expanded",o?"true":"false");new MutationObserver(function(){var n=m.classList.contains("open");t.setAttribute("aria-expanded",n?"true":"false");if(n&&!o&&c)c.focus();o=n;}).observe(m,{attributes:true,attributeFilter:["class"]});if(c)c.addEventListener("click",function(){t.focus();});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("open")){if(c)c.click();else t.click();t.focus();}});})();</script>
 </body>
 </html>

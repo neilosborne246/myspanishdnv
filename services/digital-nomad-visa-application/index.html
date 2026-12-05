@@ -65,177 +65,181 @@
 
   <!-- JSON-LD STRUCTURED DATA -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LegalService",
+      "@id": "https://myspanishdnv.com/#organization",
+      "name": "My Spanish DNV",
+      "url": "https://myspanishdnv.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://myspanishdnv.com/assets/logo-square-dark.png"
+      },
+      "parentOrganization": {
         "@type": "LegalService",
-        "@id": "https://myspanishdnv.com/#organization",
-        "name": "My Spanish DNV",
-        "url": "https://myspanishdnv.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://myspanishdnv.com/assets/logo-square-dark.png"
+        "name": "Platinum Legal Spain",
+        "url": "https://platinumlegalspain.com"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://myspanishdnv.com/services/digital-nomad-visa-application/#webpage",
+      "url": "https://myspanishdnv.com/services/digital-nomad-visa-application/",
+      "name": "Apply for Spain's Digital Nomad Visa — Online, Fast &amp; Legal",
+      "isPartOf": {
+        "@id": "https://myspanishdnv.com/#website"
+      },
+      "description": "Apply for Spain's Digital Nomad Visa with Platinum Legal Spain's immigration team. UGE or consulate route. Official translations included. Staged pricing from €500.",
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://myspanishdnv.com/services/digital-nomad-visa-application/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://myspanishdnv.com/services/digital-nomad-visa-application/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://myspanishdnv.com/"
         },
-        "parentOrganization": {
-          "@type": "LegalService",
-          "name": "Platinum Legal Spain",
-          "url": "https://platinumlegalspain.com"
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://myspanishdnv.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Digital Nomad Visa Application",
+          "item": "https://myspanishdnv.com/services/digital-nomad-visa-application/"
         }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://myspanishdnv.com/services/digital-nomad-visa-application/#service",
+      "serviceType": "Spain Digital Nomad Visa Application",
+      "name": "Spain Digital Nomad Visa Application Service",
+      "description": "Full end-to-end preparation and submission of Spain's Digital Nomad Visa (DNV). Managed through a 24/7 online dashboard by Platinum Legal Spain's immigration lawyers. UGE or consulate route. Official translations (up to €150 per person) included.",
+      "provider": {
+        "@id": "https://myspanishdnv.com/#organization"
       },
-      {
-        "@type": "WebPage",
-        "@id": "https://myspanishdnv.com/services/digital-nomad-visa-application/#webpage",
-        "url": "https://myspanishdnv.com/services/digital-nomad-visa-application/",
-        "name": "Apply for Spain's Digital Nomad Visa — Online, Fast &amp; Legal",
-        "isPartOf": { "@id": "https://myspanishdnv.com/#website" },
-        "description": "Apply for Spain's Digital Nomad Visa with Platinum Legal Spain's immigration team. UGE or consulate route. Official translations included. Staged pricing from €500.",
-        "inLanguage": "en",
-        "breadcrumb": { "@id": "https://myspanishdnv.com/services/digital-nomad-visa-application/#breadcrumb" }
+      "areaServed": {
+        "@type": "Country",
+        "name": "Spain"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://myspanishdnv.com/services/digital-nomad-visa-application/#breadcrumb",
-        "itemListElement": [
+      "url": "https://myspanishdnv.com/services/digital-nomad-visa-application/",
+      "offers": {
+        "@type": "Offer",
+        "name": "Spain DNV New Application — 1 Adult",
+        "price": "1899",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://dashboard.platinumlegalspain.com/dnv",
+        "description": "Staged: €500 to start your application + €500 pre-submission + €899 on approval. Translations up to €150 per person included. Family discount available.",
+        "priceSpecification": [
           {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://myspanishdnv.com/"
+            "@type": "UnitPriceSpecification",
+            "name": "Stage 1 — Start your application",
+            "price": "500",
+            "priceCurrency": "EUR",
+            "description": "Paid to open your dashboard case and begin document collection."
           },
           {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Services",
-            "item": "https://myspanishdnv.com/services/"
+            "@type": "UnitPriceSpecification",
+            "name": "Stage 2 — Before submission",
+            "price": "500",
+            "priceCurrency": "EUR",
+            "description": "Paid once all documents are verified and your file is ready to submit."
           },
           {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Digital Nomad Visa Application",
-            "item": "https://myspanishdnv.com/services/digital-nomad-visa-application/"
-          }
-        ]
-      },
-      {
-        "@type": "Service",
-        "@id": "https://myspanishdnv.com/services/digital-nomad-visa-application/#service",
-        "serviceType": "Spain Digital Nomad Visa Application",
-        "name": "Spain Digital Nomad Visa Application Service",
-        "description": "Full end-to-end preparation and submission of Spain's Digital Nomad Visa (DNV). Managed through a 24/7 online dashboard by Platinum Legal Spain's immigration lawyers. UGE or consulate route. Official translations (up to €150 per person) included.",
-        "provider": {
-          "@id": "https://myspanishdnv.com/#organization"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "Spain"
-        },
-        "url": "https://myspanishdnv.com/services/digital-nomad-visa-application/",
-        "offers": {
-          "@type": "Offer",
-          "name": "Spain DNV New Application — 1 Adult",
-          "price": "1899",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://dashboard.platinumlegalspain.com/dnv",
-          "description": "Staged: €500 to start your application + €500 pre-submission + €899 on approval. Translations up to €150 per person included. Family discount available.",
-          "priceSpecification": [
-            {
-              "@type": "UnitPriceSpecification",
-              "name": "Stage 1 — Start your application",
-              "price": "500",
-              "priceCurrency": "EUR",
-              "description": "Paid to open your dashboard case and begin document collection."
-            },
-            {
-              "@type": "UnitPriceSpecification",
-              "name": "Stage 2 — Before submission",
-              "price": "500",
-              "priceCurrency": "EUR",
-              "description": "Paid once all documents are verified and your file is ready to submit."
-            },
-            {
-              "@type": "UnitPriceSpecification",
-              "name": "Stage 3 — On approval",
-              "price": "899",
-              "priceCurrency": "EUR",
-              "description": "Final stage payment made only after your visa is approved."
-            }
-          ]
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Who can apply for Spain's Digital Nomad Visa?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Non-EU nationals who work remotely — either as a remote employee for a non-Spanish company, a freelancer or self-employed professional (autónomo), or a director of a company registered outside Spain. You must earn at least €3,001 per month (200% of Spain's 2027 SMI, from 1 January 2027) and have held your current role or client relationships for at least 3 months."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much does it cost to apply for the Spain Digital Nomad Visa with My Spanish DNV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Our full application service for one adult is €1,899, paid in three stages: €500 to start your application, €500 before submission, and €899 on approval. Official translations (up to €150 per person) are included. Family members can be added at a discounted rate. See our full pricing page for details."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the difference between applying via UGE and applying via a consulate?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If you are already in Spain (or can enter on a tourist visa), we submit your application directly at the Unidad de Grandes Empresas (UGE). This route grants a residence permit of up to 3 years and includes the government tasa in our price. The consulate route is for applicants based outside Spain — you apply at your nearest Spanish consulate, receive a 1-year visa first, and pay the tasa separately. Both routes lead to full residence rights."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does a Spain Digital Nomad Visa application take?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "UGE applications are typically decided in around 20 working days from submission. Consulate timelines vary by location — typically 4 to 8 weeks. Document preparation usually takes 1–2 weeks depending on how quickly you can upload and verify your documents."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I bring my family on the Spain Digital Nomad Visa?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Spouses, registered partners, and dependent children under 18 can be included as dependants on a DNV family application. You will need to demonstrate additional income above the €3,001 base: roughly €4,126/month for a couple, plus about €375/month for each additional child. We offer a family discount on our application fee."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the Spain DNV include Beckham Law tax registration?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Beckham Law tax registration is not included in the DNV application service — it is a separate post-approval tax matter handled by our tax team. If you'd like to opt into the 24% flat tax regime under the Beckham Law (Ley Beckham), we can assist you through a separate service once your visa is approved."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What documents do I need to apply for Spain's Digital Nomad Visa?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You will typically need: a valid passport, proof of employment or self-employment income (payslips, contracts, or invoices for the previous 3 months), proof of income meeting €3,001/month, a clean criminal record certificate (apostilled), evidence of healthcare cover (public cover through Social Security registration or equivalent private health insurance), and any family documents if including dependants. We guide you through every document inside the dashboard."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I work for UK or US clients on the Spain Digital Nomad Visa?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — that is precisely who the DNV is designed for. You can live in Spain while working remotely for employers or clients based outside Spain. Up to 20% of your total income may come from Spanish sources, so the visa is compatible with most remote workers and international freelancers."
-            }
+            "@type": "UnitPriceSpecification",
+            "name": "Stage 3 — On approval",
+            "price": "899",
+            "priceCurrency": "EUR",
+            "description": "Final stage payment made only after your visa is approved."
           }
         ]
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who can apply for Spain's Digital Nomad Visa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non-EU nationals who work remotely — as a remote employee for a non-Spanish company, a freelancer or self-employed professional (autónomo), or the director of a company based outside Spain. You must earn at least €3,001 per month and have been in your current role or working with your clients for at least 3 months. If you are self-employed, up to 20% of your professional activity may be for Spanish companies; employees must work for companies based outside Spain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does your DNV application service cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The full service for one adult is €1,899, paid in three stages: €500 to open your case, €500 before we submit, and €899 only when your visa is approved. Official translations are included, up to €150 per person. Family applications are discounted — see our full pricing page for family rates and what's included."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between the UGE and consulate routes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The UGE (Unidad de Grandes Empresas) route is available if you are already in Spain or can enter on a tourist visa. We submit directly on your behalf, the tasa is included in our fee, and the result is a residence permit of up to 3 years in around 20 working days. The consulate route is for applicants outside Spain: you submit at your nearest Spanish consulate, receive a 1-year visa, then apply in Spain, in the visa's last 60 days, for a residence authorisation of up to 3 years, renewable for 2-year periods. We guide you through both options and recommend the right one for your situation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to get Spain's Digital Nomad Visa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UGE applications are typically decided in around 20 working days from submission. Document preparation usually takes 1–2 weeks depending on how promptly you upload your documents and respond to any queries. Consulate timelines vary by location — typically 4 to 8 weeks from the appointment date. We'll give you a realistic estimate based on your specific consulate when you open your case."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the service include Beckham Law tax registration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beckham Law registration is not included in the DNV application service — it is a separate post-approval matter handled by Platinum Legal Spain's tax team. If you want to opt into the 24% flat tax regime (a significant benefit for most DNV holders), we can assist via a separate engagement once your visa is confirmed. Ask us about this when you open your dashboard case."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I include my spouse and children in the application?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Spouses, registered partners, and dependent children under 18 can all be included as dependants on a joint DNV application. The primary applicant must demonstrate higher income to cover each family member: roughly €4,126/month for a couple (the base €3,001 plus 75% of the 2027 SMI for your spouse), with an additional approximately €375/month per child. A family discount applies on our service fee — see the pricing page for the exact breakdown."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What documents do I need to apply for the Spain DNV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The core documents required are: a valid passport (minimum 1-year validity beyond the visa period), proof of employment or self-employment (employment contract, recent payslips, or client invoices for the past 3 months), proof of income meeting the €3,001/month threshold, a clean criminal record certificate (apostilled), and evidence of healthcare cover: public cover through Social Security registration or equivalent private health insurance. We give you a personalised document checklist inside the dashboard once you open your case."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to be in Spain to start the process?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You can open your dashboard case and complete almost all of the document preparation stage from anywhere in the world. If you choose the UGE route, you will need to be in Spain at submission — either already there or entering on a tourist visa. If you choose the consulate route, you will attend a consulate appointment in your home country. We'll confirm exactly what in-person steps are needed for your specific route."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -933,6 +937,7 @@
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
 <style>/* L1 layout 30 Nov 2026 */ @media (min-width:1280px) and (max-width:1365px){.nav-desktop{gap:1rem!important}} @media (max-width:1279px){.nav-desktop{display:none!important}.nav-toggle{display:flex!important}} .mobile-menu-pill.pill-red{padding-left:.5rem!important;padding-right:.5rem!important} html:has(#msdnv-cookie-banner.visible){scroll-padding-bottom:240px}</style>
+<style>/* E2 F1: footer clear of fixed .mobile-bar */ @media (max-width: 900px){ body{ padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px)); } }</style>
 </head>
 <body>
 
@@ -1441,7 +1446,7 @@
             <span class="faq-icon" aria-hidden="true">+</span>
           </button>
           <div class="faq-answer">
-            Non-EU nationals who work remotely — as a remote employee for a non-Spanish company, a freelancer or self-employed professional (autónomo), or the director of a company based outside Spain. You must earn at least €3,001 per month and have been in your current role or working with your clients for at least 3 months. Up to 20% of your income may come from Spanish sources.
+            Non-EU nationals who work remotely — as a remote employee for a non-Spanish company, a freelancer or self-employed professional (autónomo), or the director of a company based outside Spain. You must earn at least €3,001 per month and have been in your current role or working with your clients for at least 3 months. If you are self-employed, up to 20% of your professional activity may be for Spanish companies; employees must work for companies based outside Spain.
           </div>
         </div>
 
@@ -1629,5 +1634,7 @@
 </script>
 
   <script src="/assets/cookie-consent.js?v=20261204" defer></script>
+<style>/* E2 F2/F3 mobile menu a11y */ #mobileMenu.open{ z-index: 10001; } #mobileMenuClose{ min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; }</style>
+<script>/* E2 F2/F3 */(function(){var t=document.querySelector(".nav-toggle"),m=document.getElementById("mobileMenu"),c=document.getElementById("mobileMenuClose");if(!t||!m)return;t.setAttribute("aria-controls","mobileMenu");var o=m.classList.contains("open");t.setAttribute("aria-expanded",o?"true":"false");new MutationObserver(function(){var n=m.classList.contains("open");t.setAttribute("aria-expanded",n?"true":"false");if(n&&!o&&c)c.focus();o=n;}).observe(m,{attributes:true,attributeFilter:["class"]});if(c)c.addEventListener("click",function(){t.focus();});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("open")){if(c)c.click();else t.click();t.focus();}});})();</script>
 </body>
 </html>

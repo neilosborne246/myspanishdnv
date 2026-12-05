@@ -65,150 +65,166 @@
 
   <!-- JSON-LD STRUCTURED DATA -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://myspanishdnv.com/#organization",
-        "name": "My Spanish DNV",
-        "alternateName": "MySpanishDNV",
-        "url": "https://myspanishdnv.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://myspanishdnv.com/assets/logo-square-dark.png",
-          "width": 500,
-          "height": 500
-        },
-        "sameAs": [
-          "https://www.linkedin.com/company/platinum-legal-spain",
-          "https://www.facebook.com/myspanishdnv",
-          "https://twitter.com/myspanishdnv"
-        ],
-        "parentOrganization": {
-          "@type": "LegalService",
-          "name": "Platinum Legal Spain",
-          "url": "https://platinumlegalspain.com"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://myspanishdnv.com/#organization",
+      "name": "My Spanish DNV",
+      "alternateName": "MySpanishDNV",
+      "url": "https://myspanishdnv.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://myspanishdnv.com/assets/logo-square-dark.png",
+        "width": 500,
+        "height": 500
       },
-      {
-        "@type": "WebSite",
-        "@id": "https://myspanishdnv.com/#website",
-        "url": "https://myspanishdnv.com/",
-        "name": "My Spanish DNV",
-        "description": "Spain Digital Nomad Visa — apply online with Spanish immigration lawyers.",
-        "publisher": { "@id": "https://myspanishdnv.com/#organization" },
-        "inLanguage": "en"
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://myspanishdnv.com/#webpage",
-        "url": "https://myspanishdnv.com/",
-        "name": "Spain Digital Nomad Visa 2027 — Apply Online in Days",
-        "isPartOf": { "@id": "https://myspanishdnv.com/#website" },
-        "about": { "@id": "https://myspanishdnv.com/#service" },
-        "description": "Apply for Spain's Digital Nomad Visa with real Spanish immigration lawyers, through a 24/7 online dashboard.",
-        "inLanguage": "en"
-      },
-      {
-        "@type": "Service",
-        "@id": "https://myspanishdnv.com/#service",
-        "serviceType": "Spain Digital Nomad Visa Application",
-        "name": "Spain Digital Nomad Visa Application Service",
-        "provider": { "@id": "https://myspanishdnv.com/#organization" },
-        "areaServed": {
-          "@type": "Country",
-          "name": "Spain"
-        },
-        "description": "Full preparation and submission of the Spain Digital Nomad Visa (DNV). Flexible UGE or consulate route. Official translations by a Spanish government-approved translator included (up to €150 per person). Managed through a 24/7 online dashboard.",
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "DNV New Application — 1 Adult",
-            "price": "1899",
-            "priceCurrency": "EUR",
-            "description": "€500 to start your application + €500 pre-submission + €899 on approval. Family discount available.",
-            "availability": "https://schema.org/InStock",
-            "url": "https://dashboard.platinumlegalspain.com/dnv"
-          },
-          {
-            "@type": "Offer",
-            "name": "DNV Renewal — 1 Adult",
-            "price": "999",
-            "priceCurrency": "EUR",
-            "description": "€400 to start + €599 on approval. Family discount available.",
-            "availability": "https://schema.org/InStock",
-            "url": "https://dashboard.platinumlegalspain.com/dnv-renewal"
-          }
-        ]
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://myspanishdnv.com/"
-          }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How much income do I need for the Spain Digital Nomad Visa in 2027?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "For a single applicant from 1 January 2027 you must demonstrate €3,001 per month — equivalent to 200% of the Spanish SMI (Salario Mínimo Interprofesional). Additional income is required for family members: +75% of SMI for the first accompanying family member and +25% of SMI for each additional member."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the Beckham Law tax rate under the Spanish DNV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "DNV holders can opt into the special non-resident tax regime known as the Beckham Law. This taxes Spanish-source employment income at a flat 24% up to €600,000, for up to six years — compared to progressive rates reaching 47% under the standard regime."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does the Spanish DNV last?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Applying from within Spain (UGE route) grants a residence permit of up to 3 years directly, renewable for 2 years. Applying from abroad (consulate route) grants a one-year visa; the visa itself authorises your residence, with no TIE needed for it (Ley 14/2013, article 75.4). In its last 60 days you apply in Spain for a residence authorisation of up to 3 years (article 74 quater.3), which can then be renewed for 2-year periods. Both routes lead to permanent residency eligibility after 5 years of continuous residence."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I bring my family on the Spain Digital Nomad Visa?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Spouses, registered partners, and dependent children can be included in the application. A family discount is available on our pricing."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I work for a UK or US company on the Spanish DNV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — that is precisely who the DNV is designed for. Non-EU nationals can live in Spain while working for employers or clients based outside Spain. Up to 20% of your income may come from Spanish sources."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much does the Spanish DNV application cost?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Our DNV service for one adult is €1,899 total, paid in three stages: €500 to start your application, €500 before submission, €899 on approval. Official translations by a Spanish government-approved translator are included for new applications, up to €150 per person. Family discount available. Renewals are €999 total; translations are not included in the renewal fee."
-            }
-          }
-        ]
+      "sameAs": [
+        "https://www.linkedin.com/company/platinum-legal-spain",
+        "https://www.facebook.com/myspanishdnv",
+        "https://twitter.com/myspanishdnv"
+      ],
+      "parentOrganization": {
+        "@type": "LegalService",
+        "name": "Platinum Legal Spain",
+        "url": "https://platinumlegalspain.com"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://myspanishdnv.com/#website",
+      "url": "https://myspanishdnv.com/",
+      "name": "My Spanish DNV",
+      "description": "Spain Digital Nomad Visa — apply online with Spanish immigration lawyers.",
+      "publisher": {
+        "@id": "https://myspanishdnv.com/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://myspanishdnv.com/#webpage",
+      "url": "https://myspanishdnv.com/",
+      "name": "Spain Digital Nomad Visa 2027 — Apply Online in Days",
+      "isPartOf": {
+        "@id": "https://myspanishdnv.com/#website"
+      },
+      "about": {
+        "@id": "https://myspanishdnv.com/#service"
+      },
+      "description": "Apply for Spain's Digital Nomad Visa with real Spanish immigration lawyers, through a 24/7 online dashboard.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://myspanishdnv.com/#service",
+      "serviceType": "Spain Digital Nomad Visa Application",
+      "name": "Spain Digital Nomad Visa Application Service",
+      "provider": {
+        "@id": "https://myspanishdnv.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Spain"
+      },
+      "description": "Full preparation and submission of the Spain Digital Nomad Visa (DNV). Flexible UGE or consulate route. Official translations by a Spanish government-approved translator included (up to €150 per person). Managed through a 24/7 online dashboard.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "DNV New Application — 1 Adult",
+          "price": "1899",
+          "priceCurrency": "EUR",
+          "description": "€500 to start your application + €500 pre-submission + €899 on approval. Family discount available.",
+          "availability": "https://schema.org/InStock",
+          "url": "https://dashboard.platinumlegalspain.com/dnv"
+        },
+        {
+          "@type": "Offer",
+          "name": "DNV Renewal — 1 Adult",
+          "price": "999",
+          "priceCurrency": "EUR",
+          "description": "€400 to start + €599 on approval. Family discount available.",
+          "availability": "https://schema.org/InStock",
+          "url": "https://dashboard.platinumlegalspain.com/dnv-renewal"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://myspanishdnv.com/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much income do I need for the Spanish DNV in 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a single applicant you must demonstrate €3,001 per month — 200% of the Spanish SMI (Salario Mínimo Interprofesional). Additional income is required for family: +75% of SMI for the first accompanying family member, +25% for each additional member."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Beckham Law tax rate under the DNV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A flat 24% on Spanish-source employment income up to €600,000, for up to 6 years. It's optional, and it's a separate tax service — not bundled with your DNV application. Once your DNV is approved, we can refer you to our tax team who handle Beckham Law registrations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does the Spanish DNV last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UGE route (apply from within Spain): a residence permit of up to 3 years directly, renewable for 2 years. Consulate route (apply from your home country): a one-year visa; the visa itself authorises your residence, with no TIE needed for it (Ley 14/2013, article 75.4). In its last 60 days you apply in Spain for a residence authorisation of up to 3 years (article 74 quater.3), which can then be renewed for 2-year periods. Both routes lead to permanent residency eligibility after 5 years of continuous residence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I bring my family on the Spanish DNV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Spouses, registered partners, and dependent children can join the application. Family discount available."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I work for a UK or US company on the Spanish DNV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — that's exactly the point. The DNV is designed for non-EU nationals working remotely for foreign employers or clients. If you are self-employed, up to 20% of your professional activity may be for Spanish companies; employees must work for companies based outside Spain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does your service cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "€1,899 total for a new 1-adult application, paid in three stages (€500 + €500 + €899). Renewals are €999 total (€400 + €599). Official translations are included for new applications (up to €150 per person); renewals do not include translations. Family discount available."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I apply from inside Spain on a tourist visa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — this is the UGE route, and it's usually faster (around 20 working days). You must still be within your legal stay period at the time of application."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -1286,7 +1302,7 @@
               <div class="feature-icon" aria-hidden="true">💻</div>
               <div class="feature-text">
                 <h4>Keep working remotely</h4>
-                <p>Work for your existing employer or clients abroad. Up to 20% of your income may come from Spanish sources.</p>
+                <p>Work for your existing employer or clients abroad. If you are self-employed, up to 20% of your professional activity may be for Spanish companies; employees must work for companies based outside Spain.</p>
               </div>
             </div>
             <div class="feature-item">
@@ -1363,7 +1379,7 @@
         <div class="req-card">
           <div class="req-num">02</div>
           <h3>Remote work for non-Spanish employer</h3>
-          <p>Work for a company or clients based outside Spain. Up to 20% of your income may come from Spanish sources.</p>
+          <p>Work for a company or clients based outside Spain. If you are self-employed, up to 20% of your professional activity may be for Spanish companies; employees must work for companies based outside Spain.</p>
         </div>
         <div class="req-card">
           <div class="req-num">03</div>
@@ -1550,7 +1566,7 @@
         </details>
         <details>
           <summary>Can I work for a UK or US company on the Spanish DNV?</summary>
-          <p>Yes — that's exactly the point. The DNV is designed for non-EU nationals working remotely for foreign employers or clients. Up to 20% of income may come from Spanish sources.</p>
+          <p>Yes — that's exactly the point. The DNV is designed for non-EU nationals working remotely for foreign employers or clients. If you are self-employed, up to 20% of your professional activity may be for Spanish companies; employees must work for companies based outside Spain.</p>
         </details>
         <details>
           <summary>How much does your service cost?</summary>
@@ -1698,5 +1714,7 @@
 
   <!-- GDPR COOKIE CONSENT -->
   <script src="/assets/cookie-consent.js?v=20261204" defer></script>
+<style>/* E2 F2/F3 mobile menu a11y */ #mobileMenu.open{ z-index: 10001; } #mobileMenuClose{ min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; }</style>
+<script>/* E2 F2/F3 */(function(){var t=document.querySelector(".nav-toggle"),m=document.getElementById("mobileMenu"),c=document.getElementById("mobileMenuClose");if(!t||!m)return;t.setAttribute("aria-controls","mobileMenu");var o=m.classList.contains("open");t.setAttribute("aria-expanded",o?"true":"false");new MutationObserver(function(){var n=m.classList.contains("open");t.setAttribute("aria-expanded",n?"true":"false");if(n&&!o&&c)c.focus();o=n;}).observe(m,{attributes:true,attributeFilter:["class"]});if(c)c.addEventListener("click",function(){t.focus();});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("open")){if(c)c.click();else t.click();t.focus();}});})();</script>
 </body>
 </html>

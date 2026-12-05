@@ -64,91 +64,105 @@
 
   <!-- JSON-LD STRUCTURED DATA -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LegalService",
+      "@id": "https://myspanishdnv.com/#organization",
+      "name": "My Spanish DNV",
+      "url": "https://myspanishdnv.com/",
+      "email": "hola@myspanishvisa.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://myspanishdnv.com/assets/logo-square-dark.png"
+      },
+      "parentOrganization": {
         "@type": "LegalService",
-        "@id": "https://myspanishdnv.com/#organization",
-        "name": "My Spanish DNV",
-        "url": "https://myspanishdnv.com/",
-        "email": "hola@myspanishvisa.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://myspanishdnv.com/assets/logo-square-dark.png"
-        },
-        "parentOrganization": {
-          "@type": "LegalService",
-          "name": "Platinum Legal Spain",
-          "url": "https://platinumlegalspain.com"
-        }
-      },
-      {
-        "@type": "ContactPage",
-        "@id": "https://myspanishdnv.com/contact/#webpage",
-        "url": "https://myspanishdnv.com/contact/",
-        "name": "Contact My Spanish DNV — Speak to a Spain DNV Specialist",
-        "isPartOf": { "@id": "https://myspanishdnv.com/#website" },
-        "description": "Contact the My Spanish DNV team for questions about Spain's Digital Nomad Visa application, eligibility, pricing, and renewal.",
-        "inLanguage": "en",
-        "breadcrumb": { "@id": "https://myspanishdnv.com/contact/#breadcrumb" }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://myspanishdnv.com/contact/#breadcrumb",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://myspanishdnv.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://myspanishdnv.com/contact/" }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can I ask a question before committing to the service?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Email hola@myspanishvisa.com with your question and we'll give you an honest, no-obligation answer. We're happy to help you decide whether the DNV is the right option for your situation before you pay anything."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I ask a quick question before committing to the service?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Email hola@myspanishvisa.com with your question and we'll give you an honest, no-obligation answer. We're happy to help you decide whether the DNV is the right option for your situation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you offer a free consultation before I apply?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Check your eligibility and book a free consultation through your dashboard before you apply. Straightforward questions can also be answered by email. Once you start an application through the dashboard, your case manager is available for detailed discussion."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I include in my enquiry email?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "To get the most useful answer, include: your nationality, your current country of residence, whether you are employed or self-employed, and your approximate monthly income. This helps us give you accurate eligibility guidance without unnecessary back-and-forth."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "I am already a client — how do I contact my case manager?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Log in to your dashboard at dashboard.platinumlegalspain.com and open your active case. All communication with your case manager happens inside the dashboard so everything is recorded in one place."
-            }
-          }
-        ]
+        "name": "Platinum Legal Spain",
+        "url": "https://platinumlegalspain.com"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "ContactPage",
+      "@id": "https://myspanishdnv.com/contact/#webpage",
+      "url": "https://myspanishdnv.com/contact/",
+      "name": "Contact My Spanish DNV — Speak to a Spain DNV Specialist",
+      "isPartOf": {
+        "@id": "https://myspanishdnv.com/#website"
+      },
+      "description": "Contact the My Spanish DNV team for questions about Spain's Digital Nomad Visa application, eligibility, pricing, and renewal.",
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://myspanishdnv.com/contact/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://myspanishdnv.com/contact/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://myspanishdnv.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contact",
+          "item": "https://myspanishdnv.com/contact/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I ask a question before committing to the service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, absolutely. Email hola@myspanishvisa.com with your question and we'll give you a clear, no-obligation answer. If the DNV isn't the right option for your situation, we'll tell you that too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer a free consultation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Check your eligibility and book a free consultation through your dashboard before you apply. Straightforward questions can also be answered by email. Once you open an application through the dashboard, your dedicated case manager is available for detailed discussion throughout the process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I'm already a client. How do I reach my case manager?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Log in to your dashboard at dashboard.platinumlegalspain.com and open your active case. All communication with your case manager takes place inside the dashboard so everything is recorded in one place. For urgent matters, send a message through the case thread directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with clients from any country?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spain's Digital Nomad Visa is for non-EU/EEA nationals, applying from abroad through a Spanish consulate or from Spain through the UGE. Our team works with clients from across the world. If you are uncertain whether your nationality qualifies, email us and we'll let you know straight away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my enquiry handled by a real person or an automated system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All enquiries and case work are handled by our specialist immigration team — not chatbots, not automated pipelines, and not a call centre. When you email us, a real person reads it and replies."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -729,5 +743,7 @@
 </script>
 
   <script src="/assets/cookie-consent.js?v=20261204" defer></script>
+<style>/* E2 F2/F3 mobile menu a11y */ #mobileMenu.open{ z-index: 10001; } #mobileMenuClose{ min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; }</style>
+<script>/* E2 F2/F3 */(function(){var t=document.querySelector(".nav-toggle"),m=document.getElementById("mobileMenu"),c=document.getElementById("mobileMenuClose");if(!t||!m)return;t.setAttribute("aria-controls","mobileMenu");var o=m.classList.contains("open");t.setAttribute("aria-expanded",o?"true":"false");new MutationObserver(function(){var n=m.classList.contains("open");t.setAttribute("aria-expanded",n?"true":"false");if(n&&!o&&c)c.focus();o=n;}).observe(m,{attributes:true,attributeFilter:["class"]});if(c)c.addEventListener("click",function(){t.focus();});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("open")){if(c)c.click();else t.click();t.focus();}});})();</script>
 </body>
 </html>

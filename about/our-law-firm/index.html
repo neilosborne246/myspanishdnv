@@ -64,85 +64,121 @@
 
   <!-- JSON-LD STRUCTURED DATA -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LegalService",
+      "@id": "https://myspanishdnv.com/#organization",
+      "name": "My Spanish DNV",
+      "url": "https://myspanishdnv.com/",
+      "description": "Spain Digital Nomad Visa application and renewal service — specialist immigration team, transparent staged pricing, final payment only on approval.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://myspanishdnv.com/assets/logo-square-dark.png"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Spain"
+      },
+      "serviceType": "Immigration Legal Services",
+      "parentOrganization": {
         "@type": "LegalService",
-        "@id": "https://myspanishdnv.com/#organization",
-        "name": "My Spanish DNV",
-        "url": "https://myspanishdnv.com/",
-        "description": "Spain Digital Nomad Visa application and renewal service — specialist immigration team, transparent staged pricing, final payment only on approval.",
-        "logo": { "@type": "ImageObject", "url": "https://myspanishdnv.com/assets/logo-square-dark.png" },
-        "areaServed": { "@type": "Country", "name": "Spain" },
-        "serviceType": "Immigration Legal Services",
-        "parentOrganization": {
-          "@type": "LegalService",
-          "name": "Platinum Legal Spain",
-          "url": "https://platinumlegalspain.com",
-          "description": "Registered Spanish immigration law firm providing Digital Nomad Visa, Non-Lucrative Visa, and residency services.",
-          "areaServed": { "@type": "Country", "name": "Spain" }
+        "name": "Platinum Legal Spain",
+        "url": "https://platinumlegalspain.com",
+        "description": "Registered Spanish immigration law firm providing Digital Nomad Visa, Non-Lucrative Visa, and residency services.",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Spain"
         }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://myspanishdnv.com/about/our-law-firm/#webpage",
-        "url": "https://myspanishdnv.com/about/our-law-firm/",
-        "name": "Spain DNV Immigration Specialists — About My Spanish DNV",
-        "isPartOf": { "@id": "https://myspanishdnv.com/#website" },
-        "description": "My Spanish DNV is a specialist immigration service for Spain's Digital Nomad Visa — dedicated case handlers, transparent pricing, and final payment only on approval.",
-        "inLanguage": "en",
-        "breadcrumb": { "@id": "https://myspanishdnv.com/about/our-law-firm/#breadcrumb" }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://myspanishdnv.com/about/our-law-firm/#breadcrumb",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://myspanishdnv.com/" },
-          { "@type": "ListItem", "position": 2, "name": "About", "item": "https://myspanishdnv.com/about/" },
-          { "@type": "ListItem", "position": 3, "name": "Our Law Firm", "item": "https://myspanishdnv.com/about/our-law-firm/" }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is My Spanish DNV a real law firm?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "My Spanish DNV is a specialist immigration service for Spain's Digital Nomad Visa. Every application is handled by our dedicated immigration team — not by automated systems, not by a referral network."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Who handles my Spain DNV application?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Once you open a case on the dashboard, you are assigned a dedicated case handler who reviews your documents, prepares your application forms, and manages the submission process on your behalf. You deal with the same person from start to finish."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why use a law firm for a Spain Digital Nomad Visa application?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Spain's DNV application requires precise document preparation, correct route selection (UGE vs consulate), and knowledge of current Spanish immigration authority requirements. Errors or missing documents cause rejections and delays. A qualified immigration law firm ensures your file is complete, correctly formatted, and submitted through the right channel first time."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you handle other visa types?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Beyond the Digital Nomad Visa, our specialist team handles the Non-Lucrative Visa (NLV) at myspanishnlv.com, Student Visas, and post-approval services including Beckham Law tax registration."
-            }
-          }
-        ]
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://myspanishdnv.com/about/our-law-firm/#webpage",
+      "url": "https://myspanishdnv.com/about/our-law-firm/",
+      "name": "Spain DNV Immigration Specialists — About My Spanish DNV",
+      "isPartOf": {
+        "@id": "https://myspanishdnv.com/#website"
+      },
+      "description": "My Spanish DNV is a specialist immigration service for Spain's Digital Nomad Visa — dedicated case handlers, transparent pricing, and final payment only on approval.",
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://myspanishdnv.com/about/our-law-firm/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://myspanishdnv.com/about/our-law-firm/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://myspanishdnv.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://myspanishdnv.com/about/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Our Law Firm",
+          "item": "https://myspanishdnv.com/about/our-law-firm/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is behind My Spanish DNV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "My Spanish DNV is a specialist immigration service built around a dedicated immigration team with deep experience in Spain's residency and visa system. Every application is handled by experienced specialists — not by automated systems, not by a referral network, and not by a call centre."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who specifically handles my application?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When you open a case on the dashboard, you are assigned a dedicated case handler from our immigration team. They review every document, prepare all application forms, manage the submission, and are your point of contact throughout the process. You deal with the same person from start to finish."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why use specialists rather than doing it myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spain's DNV application requires precise document preparation, correct route selection (UGE vs consulate), certified translations, knowledge of current Spanish immigration authority requirements, and follow-up if anything is queried. Errors or missing documents cause rejections. Rejections are expensive to recover from and can affect your ability to reapply. An experienced immigration specialist ensures your file is complete, correct, and submitted properly the first time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What languages does the team work in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our client-facing team operates in English throughout. All client communication, document requests, and case updates are in English. Applications are of course submitted in Spanish to the Spanish authorities — but you will never need to navigate that side of things yourself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle other visa types?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Beyond the DNV, our specialist team handles the Non-Lucrative Visa (NLV) at myspanishnlv.com, Student Visas, and post-approval services including Beckham Law tax registration."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -355,6 +391,7 @@
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
 <style>/* L1 layout 30 Nov 2026 */ @media (min-width:1280px) and (max-width:1365px){.nav-desktop{gap:1rem!important}} @media (max-width:1279px){.nav-desktop{display:none!important}.nav-toggle{display:flex!important}} .mobile-menu-pill.pill-red{padding-left:.5rem!important;padding-right:.5rem!important} html:has(#msdnv-cookie-banner.visible){scroll-padding-bottom:240px}</style>
+<style>/* E2 F1: footer clear of fixed .mobile-bar */ @media (max-width: 900px){ body{ padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px)); } }</style>
 </head>
 <body>
 
@@ -738,5 +775,7 @@
 </script>
 
   <script src="/assets/cookie-consent.js?v=20261204" defer></script>
+<style>/* E2 F2/F3 mobile menu a11y */ #mobileMenu.open{ z-index: 10001; } #mobileMenuClose{ min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; }</style>
+<script>/* E2 F2/F3 */(function(){var t=document.querySelector(".nav-toggle"),m=document.getElementById("mobileMenu"),c=document.getElementById("mobileMenuClose");if(!t||!m)return;t.setAttribute("aria-controls","mobileMenu");var o=m.classList.contains("open");t.setAttribute("aria-expanded",o?"true":"false");new MutationObserver(function(){var n=m.classList.contains("open");t.setAttribute("aria-expanded",n?"true":"false");if(n&&!o&&c)c.focus();o=n;}).observe(m,{attributes:true,attributeFilter:["class"]});if(c)c.addEventListener("click",function(){t.focus();});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("open")){if(c)c.click();else t.click();t.focus();}});})();</script>
 </body>
 </html>

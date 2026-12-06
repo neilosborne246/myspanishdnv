@@ -100,13 +100,13 @@
   /* Banner text by page language (draft translations, native review pending; 2 Dec 2026).
      Only the visible text changes: storage key, expiry, events and Consent Mode code are unchanged.
      English pages (and any language not listed) keep the original English text. The policy pages
-     are in English, so translated banners mark the links with the locale's "opens in English" note. */
+     are in English. Owner instruction 6 Dec 2026: no "opens in English" notes on translated banners. */
   var BANNER_TEXT = {
     "es": {
       "text": "Usamos cookies para entender cómo utilizan los visitantes nuestro sitio y mejorar tu experiencia. Puedes aceptar o rechazar las cookies no esenciales.",
       "cookies": "Política de cookies",
       "privacy": "Política de privacidad",
-      "note": "(Se abre en inglés)",
+      "note": "",
       "decline": "Rechazar",
       "accept": "Aceptar cookies",
       "label": "Consentimiento de cookies"
@@ -115,7 +115,7 @@
       "text": "Nous utilisons des cookies pour comprendre comment les visiteurs utilisent notre site et améliorer votre expérience. Vous pouvez accepter ou refuser les cookies non essentiels.",
       "cookies": "Politique relative aux cookies",
       "privacy": "Politique de confidentialité",
-      "note": "(S’ouvre en anglais)",
+      "note": "",
       "decline": "Refuser",
       "accept": "Accepter les cookies",
       "label": "Consentement aux cookies"
@@ -124,7 +124,7 @@
       "text": "Usamos cookies para entender como os visitantes usam nosso site e melhorar sua experiência. Você pode aceitar ou recusar os cookies não essenciais.",
       "cookies": "Política de cookies",
       "privacy": "Política de privacidade",
-      "note": "(Abre em inglês)",
+      "note": "",
       "decline": "Recusar",
       "accept": "Aceitar cookies",
       "label": "Consentimento de cookies"
@@ -133,7 +133,7 @@
       "text": "我们使用 Cookie 来了解访问者如何使用本网站，并改善您的体验。您可以接受或拒绝非必要 Cookie。",
       "cookies": "Cookie 政策",
       "privacy": "隐私政策",
-      "note": "（以英语打开）",
+      "note": "",
       "decline": "拒绝",
       "accept": "接受 Cookie",
       "label": "Cookie 同意"
@@ -142,7 +142,7 @@
       "text": "我們使用 Cookie 來了解訪客如何使用本網站，並改善您的體驗。您可以接受或拒絕非必要 Cookie。",
       "cookies": "Cookie 政策",
       "privacy": "隱私權政策",
-      "note": "（以英語開啟）",
+      "note": "",
       "decline": "拒絕",
       "accept": "接受 Cookie",
       "label": "Cookie 同意"
@@ -151,7 +151,7 @@
       "text": "Мы используем файлы cookie, чтобы понимать, как посетители пользуются сайтом, и улучшать его работу. Вы можете принять или отклонить необязательные файлы cookie.",
       "cookies": "Политика использования файлов cookie",
       "privacy": "Политика конфиденциальности",
-      "note": "(Откроется на английском языке)",
+      "note": "",
       "decline": "Отклонить",
       "accept": "Принять файлы cookie",
       "label": "Согласие на файлы cookie"
@@ -160,7 +160,7 @@
       "text": "نستخدم ملفات تعريف الارتباط لفهم كيفية استخدام الزوار لموقعنا وتحسين تجربتك. يمكنك قبول ملفات تعريف الارتباط غير الضرورية أو رفضها.",
       "cookies": "سياسة ملفات تعريف الارتباط",
       "privacy": "سياسة الخصوصية",
-      "note": "(يفتح باللغة الإنجليزية)",
+      "note": "",
       "decline": "رفض",
       "accept": "قبول ملفات تعريف الارتباط",
       "label": "الموافقة على ملفات تعريف الارتباط"
@@ -169,7 +169,7 @@
       "text": "Ziyaretçilerin sitemizi nasıl kullandığını anlamak ve deneyiminizi iyileştirmek için çerezler kullanıyoruz. Zorunlu olmayan çerezleri kabul edebilir veya reddedebilirsiniz.",
       "cookies": "Çerez politikası",
       "privacy": "Gizlilik politikası",
-      "note": "(İngilizce açılır)",
+      "note": "",
       "decline": "Reddet",
       "accept": "Çerezleri kabul et",
       "label": "Çerez onayı"
@@ -178,7 +178,7 @@
       "text": "ما از کوکی‌ها استفاده می‌کنیم تا بفهمیم بازدیدکنندگان چگونه از سایت ما استفاده می‌کنند و تجربهٔ شما را بهتر کنیم. می‌توانید کوکی‌های غیرضروری را بپذیرید یا رد کنید.",
       "cookies": "سیاست کوکی‌ها",
       "privacy": "سیاست حفظ حریم خصوصی",
-      "note": "(به زبان انگلیسی باز می‌شود)",
+      "note": "",
       "decline": "رد کردن",
       "accept": "پذیرش کوکی‌ها",
       "label": "رضایت کوکی"
@@ -205,8 +205,8 @@
     banner.setAttribute('aria-live', 'polite');
     banner.innerHTML = t ?
       ('<p>' + esc(t.text) + ' ' +
-        '<a href="/legal/cookie-policy/" rel="noopener">' + esc(t.cookies) + '</a> <span class="msdnv-cookie-en">' + esc(t.note) + '</span> &nbsp;·&nbsp; ' +
-        '<a href="/legal/privacy-policy/" rel="noopener">' + esc(t.privacy) + '</a> <span class="msdnv-cookie-en">' + esc(t.note) + '</span>' +
+        '<a href="/legal/cookie-policy/" rel="noopener">' + esc(t.cookies) + '</a> &nbsp;·&nbsp; ' +
+        '<a href="/legal/privacy-policy/" rel="noopener">' + esc(t.privacy) + '</a>' +
       '</p>' +
       '<div class="msdnv-cookie-actions">' +
         '<button class="msdnv-cookie-btn msdnv-cookie-btn-decline" id="msdnv-cookie-decline">' + esc(t.decline) + '</button>' +

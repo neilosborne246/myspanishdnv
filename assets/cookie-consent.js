@@ -357,7 +357,8 @@
     var text = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 90);
     var path = location.pathname;
 
-    if (/dashboard\.platinumlegalspain\.com\/dnv/i.test(href)) {
+    // New DNV application only: /dnv exactly (with optional query or fragment); not /dnv-renewal or /dashboard.
+    if (/^https:\/\/dashboard\.myspanishvisa\.com\/dnv\/?(?:[?#]|$)/i.test(href)) {
       gtagSafe('event', 'start_application_click', { link_url: href, link_text: text, page_path: path });
     } else if (/^\/book-a-call\/?(?:[#?]|$)/.test(href)) {
       gtagSafe('event', 'book_call_cta_click', { link_url: href, link_text: text, page_path: path });

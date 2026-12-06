@@ -473,7 +473,8 @@
       c.style.zIndex = '2';   // above the following hero section, below the fixed header (z-index 100)
       // The generic nav rule spreads items apart (space-between); keep the trail compact once it is visible.
       if (getComputedStyle(c).justifyContent === 'space-between') c.style.justifyContent = 'flex-start';
-      if (next != null) { var over = Math.ceil(docTop + shift + r.height + 12 - next); if (over > 0) c.style.marginBottom = over + 'px'; }
+      // Add to the breadcrumb's own bottom margin (inline styles were cleared above, so this is the stylesheet value).
+      if (next != null) { var over = Math.ceil(docTop + shift + r.height + 12 - next); if (over > 0) c.style.marginBottom = ((parseFloat(getComputedStyle(c).marginBottom) || 0) + over) + 'px'; }
     });
   }
 

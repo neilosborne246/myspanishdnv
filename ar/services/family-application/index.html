@@ -333,23 +333,46 @@
   </style>
   <style>/* nav fits with the Health insurance link */ .nav-desktop a { white-space: nowrap; } @media (max-width: 1366px) { .nav-desktop { gap: 1.75rem; } }</style>
 <style>/* L1 layout 30 Nov 2026 */ @media (min-width:1280px) and (max-width:1365px){.nav-desktop{gap:1rem!important}} @media (max-width:1279px){.nav-desktop{display:none!important}.nav-toggle{display:flex!important}} .mobile-menu-pill.pill-red{padding-left:.5rem!important;padding-right:.5rem!important} html:has(#msdnv-cookie-banner.visible){scroll-padding-bottom:240px}</style>
-<style>/* language menu 6 Dec 2026 */
-.lang-nav{position:relative;z-index:5}
-.lang-menu{position:relative;margin:0 0 1.1rem;max-width:720px}
-.lang-menu summary{list-style:none;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.55rem 1rem;border:1px solid rgba(255,255,255,.35);border-radius:999px;font-size:1rem;font-weight:600;cursor:pointer;color:#fff;background:rgba(255,255,255,.06)}
+<style>/* language menu 6 Dec 2026 (header) */
+nav .nav-desktop{order:2;margin-inline-start:auto}
+nav .nav-toggle{order:4}
+.lang-nav{position:relative;order:3;flex:none;margin-inline-start:1.25rem;z-index:5}
+.lang-menu{position:relative}
+.lang-menu summary{list-style:none;display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:44px;padding:.4rem .95rem;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;font-size:.88rem;font-weight:600;line-height:1;white-space:nowrap;cursor:pointer;color:#fff;background:rgba(255,255,255,.12)}
+.lang-menu summary:hover,.lang-menu[open] summary{background:rgba(255,255,255,.22);border-color:#fff}
 .lang-menu summary::-webkit-details-marker{display:none}
-.lang-menu summary::after{content:"\25BE";font-size:.85rem;opacity:.8}
+.lang-menu summary::after{content:"\25BE";font-size:.8rem;opacity:.9}
 .lang-menu[open] summary::after{content:"\25B4"}
 .lang-menu summary:focus-visible,.lang-menu a:focus-visible{outline:3px solid #facf39;outline-offset:2px}
-.lang-list{list-style:none;margin:.5rem 0 0;padding:.5rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.35rem;background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
-.lang-list a{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-height:52px;padding:.5rem .8rem;border-radius:10px;color:#0c1930;text-decoration:none;font-size:1.05rem;font-weight:600;line-height:1.3}
+.lang-code{display:none}
+.lang-list{position:absolute;top:calc(100% + .5rem);inset-inline-end:0;width:min(460px,calc(100vw - 24px));max-height:calc(100vh - 7rem);overflow-y:auto;list-style:none;margin:0;padding:.5rem;display:grid;grid-template-columns:1fr 1fr;gap:.35rem;background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.lang-list a{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-height:52px;padding:.5rem .8rem;border-radius:10px;color:#0c1930;text-decoration:none;font-size:1rem;font-weight:600;line-height:1.3;letter-spacing:normal;text-transform:none}
 .lang-list a .ln{unicode-bidi:isolate}
-.lang-list a small{font-size:.8rem;font-weight:400;color:#4a5568}
+.lang-list a small{font-size:.78rem;font-weight:400;color:#4a5568}
 .lang-list a:hover{background:#eef2f7}
 .lang-list a[aria-current]{background:#0c1930;color:#fff}
 .lang-list a[aria-current] small{color:#dce3ed}
-@media (max-width:480px){.lang-list{grid-template-columns:1fr 1fr}.lang-list a{font-size:1rem;padding:.5rem .6rem}}
-@media (max-width:768px){.lang-menu{margin-bottom:.8rem}}
+nav .nav-desktop{gap:1.25rem!important}
+@media (min-width:1700px){nav .nav-desktop{gap:2rem!important}}
+@media (min-width:1280px){nav{padding-inline:2.5rem}}
+@media (max-width:1279px){.lang-nav{margin-inline-start:auto;margin-inline-end:.75rem}}
+@media (max-width:600px){
+nav{padding-inline:clamp(4px,calc((100vw - 356px) / 2),16px)}
+.lang-nav{position:absolute;top:10px;inset-inline-end:clamp(4px,calc((100vw - 356px) / 2),16px);margin:0}
+nav .nav-toggle{transform:translateY(24px)}
+.lang-menu summary{width:44px;min-width:44px;padding:0;gap:.15rem;font-size:.72rem;letter-spacing:.02em}
+.lang-menu summary::after{font-size:.6rem}
+.lang-cur{display:none}.lang-code{display:inline}
+.lang-list{width:calc(100vw - 24px);max-height:calc(100vh - 6rem)}
+.lang-list a{font-size:.95rem;padding:.45rem .6rem}
+}
+@media (max-width:359px){
+nav{padding:24px calc((100vw - 300px) / 2) 8px}
+.lang-nav{top:4px;inset-inline-end:auto;inset-inline-start:auto;left:auto;right:calc((100vw - 300px) / 2 + 50px)}
+nav .nav-toggle:not(.active){position:absolute;top:4px;left:auto;right:calc((100vw - 300px) / 2);transform:none;width:44px;height:44px;padding:9px 10px;margin:0;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;background:rgba(255,255,255,.12)}
+nav .nav-toggle:not(.active) span{margin:5px auto;width:20px}
+.lang-list{inset-inline-end:auto;inset-inline-start:auto;left:auto;right:-50px;width:300px}
+}
 </style>
 <style>/* RTL 6 Dec 2026: mirrored layout for Arabic and Persian */
 [dir=rtl] body{text-align:right}
@@ -367,6 +390,7 @@
 
 <nav>
   <a href="/ar/" class="nav-logo"><img src="/assets/logo-dark-bg.png" alt="My Spanish DNV: الصفحة الرئيسية" /></a>
+  <div class="lang-nav" role="navigation" aria-label="اللغة"><details class="lang-menu"><summary aria-label="اللغة: العربية"><span aria-hidden="true">🌐</span><span class="lang-cur">العربية</span><span class="lang-code" aria-hidden="true">AR</span></summary><ul class="lang-list" role="list"><li><a href="/services/family-application/" hreflang="en"><span class="ln" lang="en" dir="ltr">English</span><small dir="ltr">English</small></a></li><li><a href="/es/services/family-application/" hreflang="es"><span class="ln" lang="es" dir="ltr">Español</span><small dir="ltr">Spanish</small></a></li><li><a href="/fr/services/family-application/" hreflang="fr"><span class="ln" lang="fr" dir="ltr">Français</span><small dir="ltr">French</small></a></li><li><a href="/pt-br/services/family-application/" hreflang="pt-BR"><span class="ln" lang="pt-BR" dir="ltr">Português (Brasil)</span><small dir="ltr">Portuguese (Brazil)</small></a></li><li><a href="/zh-cn/services/family-application/" hreflang="zh-CN"><span class="ln" lang="zh-CN" dir="ltr">简体中文</span><small dir="ltr">中国大陆 · Mainland China</small></a></li><li><a href="/zh-tw/services/family-application/" hreflang="zh-TW"><span class="ln" lang="zh-TW" dir="ltr">繁體中文</span><small dir="ltr">台灣 · Taiwan</small></a></li><li><a href="/ru/services/family-application/" hreflang="ru"><span class="ln" lang="ru" dir="ltr">Русский</span><small dir="ltr">Russian</small></a></li><li><a href="/ar/services/family-application/" hreflang="ar" aria-current="true"><span class="ln" lang="ar" dir="rtl">العربية</span><small dir="ltr">Arabic</small></a></li><li><a href="/tr/services/family-application/" hreflang="tr"><span class="ln" lang="tr" dir="ltr">Türkçe</span><small dir="ltr">Turkish</small></a></li><li><a href="/fa/services/family-application/" hreflang="fa"><span class="ln" lang="fa" dir="rtl">فارسی</span><small dir="ltr">Persian</small></a></li></ul></details></div>
   <button class="nav-toggle" aria-label="فتح القائمة" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
@@ -412,7 +436,6 @@
   <!-- HERO -->
   <div class="page-hero">
     <div class="section-inner">
-      <div class="lang-nav" role="navigation" aria-label="اللغة"><details class="lang-menu"><summary aria-label="اللغة: العربية"><span aria-hidden="true">🌐</span> العربية</summary><ul class="lang-list" role="list"><li><a href="/services/family-application/" hreflang="en"><span class="ln" lang="en" dir="ltr">English</span><small dir="ltr">English</small></a></li><li><a href="/es/services/family-application/" hreflang="es"><span class="ln" lang="es" dir="ltr">Español</span><small dir="ltr">Spanish</small></a></li><li><a href="/fr/services/family-application/" hreflang="fr"><span class="ln" lang="fr" dir="ltr">Français</span><small dir="ltr">French</small></a></li><li><a href="/pt-br/services/family-application/" hreflang="pt-BR"><span class="ln" lang="pt-BR" dir="ltr">Português (Brasil)</span><small dir="ltr">Portuguese (Brazil)</small></a></li><li><a href="/zh-cn/services/family-application/" hreflang="zh-CN"><span class="ln" lang="zh-CN" dir="ltr">简体中文</span><small dir="ltr">中国大陆 · Mainland China</small></a></li><li><a href="/zh-tw/services/family-application/" hreflang="zh-TW"><span class="ln" lang="zh-TW" dir="ltr">繁體中文</span><small dir="ltr">台灣 · Taiwan</small></a></li><li><a href="/ru/services/family-application/" hreflang="ru"><span class="ln" lang="ru" dir="ltr">Русский</span><small dir="ltr">Russian</small></a></li><li><a href="/ar/services/family-application/" hreflang="ar" aria-current="true"><span class="ln" lang="ar" dir="rtl">العربية</span><small dir="ltr">Arabic</small></a></li><li><a href="/tr/services/family-application/" hreflang="tr"><span class="ln" lang="tr" dir="ltr">Türkçe</span><small dir="ltr">Turkish</small></a></li><li><a href="/fa/services/family-application/" hreflang="fa"><span class="ln" lang="fa" dir="rtl">فارسی</span><small dir="ltr">Persian</small></a></li></ul></details></div>
       <p class="page-hero-label">طلب العائلة</p>
       <h1>اصطحب عائلتك إلى إسبانيا بموجب <em>تأشيرة الرحّالة الرقميين</em></h1>
       <p class="page-hero-sub">يمكن لحاملي تأشيرة الرحّالة الرقميين إدراج الزوج/الزوجة أو الشريك والأطفال المُعالين في طلبهم. ويمكن لعائلتك العيش معك في إسبانيا، ولكل فرد منها تصريح إقامة خاص به بصفته أحد أفراد عائلتك، ويحق لأطفالك الالتحاق بالتعليم الحكومي المجاني.</p>
